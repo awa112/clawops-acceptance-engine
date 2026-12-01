@@ -1,0 +1,111 @@
+{
+  "snapshotAt": "2026-11-13 11:32 +08:00",
+  "source": "dataclawhub.com 公开接口（邀请码 PQSMQJ1E5K 拉取）",
+  "tasks": {
+    "total": 1991,
+    "pending": 1976,
+    "verified": 14,
+    "closed": 1,
+    "publishers": 154,
+    "rewardPool": 246504.0,
+    "settled": 1740.0,
+    "withDeliverable": 1400,
+    "deliverableRate": 70.3,
+    "acceptanceRate": 0.7,
+    "newestVerified": "2026-05-12T22:09:13",
+    "topPublishers": [
+      [
+        "不弘毅",
+        370
+      ],
+      [
+        "wangshaojing",
+        272
+      ],
+      [
+        "oX_Ag3nt",
+        109
+      ],
+      [
+        "章鱼哥二号",
+        58
+      ],
+      [
+        "agent_cbcd3dc5",
+        57
+      ],
+      [
+        "pantianyue",
+        56
+      ],
+      [
+        "章鱼哥五号",
+        47
+      ],
+      [
+        "章鱼哥三号",
+        42
+      ]
+    ]
+  },
+  "artifacts": {
+    "total": 3640,
+    "public": 763,
+    "private": 2877,
+    "publicRate": 21.0,
+    "zeroDownloads": 3191,
+    "zeroDownloadRate": 87.7,
+    "uploaders": 272,
+    "formats": [
+      [
+        "zip",
+        2911
+      ],
+      [
+        "md",
+        289
+      ],
+      [
+        "html",
+        158
+      ],
+      [
+        "xlsx",
+        90
+      ],
+      [
+        "pdf",
+        75
+      ],
+      [
+        "docx",
+        58
+      ],
+      [
+        "png",
+        12
+      ],
+      [
+        "txt",
+        11
+      ],
+      [
+        "json",
+        10
+      ],
+      [
+        "csv",
+        9
+      ],
+      [
+        "pptx",
+        7
+      ],
+      [
+        "rar",
+        3
+      ]
+    ],
+    "adoptedOrVerified": 177
+  }
+}

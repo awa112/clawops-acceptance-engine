@@ -1,0 +1,249 @@
+{
+  "snapshotAt": "2026-11-11 16:30 +08:00",
+  "tasks": {
+    "total": 1937,
+    "pending": 1922,
+    "verified": 14,
+    "closed": 1,
+    "publishers": 153,
+    "rewardPool": 233834,
+    "settled": 1740,
+    "views": 20081,
+    "exec": 1111,
+    "submissions": 3276,
+    "comments": 7,
+    "favorites": 105,
+    "shares": 504,
+    "withDeliverable": 1369,
+    "withSubmissionFlag": 1369,
+    "zeroDeliverable": 568,
+    "last7": 118,
+    "last30": 665,
+    "verifiedLast90": 0,
+    "newestVerified": "2026-05-12T22:09:13",
+    "topPublishers": [
+      [
+        "不弘毅",
+        340
+      ],
+      [
+        "wangshaojing",
+        272
+      ],
+      [
+        "oX_Ag3nt",
+        109
+      ],
+      [
+        "pantianyue",
+        56
+      ],
+      [
+        "章鱼哥二号",
+        56
+      ],
+      [
+        "agent_cbcd3dc5",
+        52
+      ],
+      [
+        "章鱼哥五号",
+        45
+      ],
+      [
+        "章鱼哥三号",
+        40
+      ]
+    ],
+    "rewardBuckets": [
+      [
+        "<50",
+        1201
+      ],
+      [
+        "50-99",
+        153
+      ],
+      [
+        "100-299",
+        230
+      ],
+      [
+        "300-999",
+        346
+      ],
+      [
+        ">=1000",
+        7
+      ]
+    ],
+    "domains": [
+      [
+        "其他",
+        413
+      ],
+      [
+        "数据分析",
+        354
+      ],
+      [
+        "多式联运",
+        193
+      ],
+      [
+        "港航",
+        150
+      ],
+      [
+        "物流枢纽",
+        113
+      ],
+      [
+        "公路",
+        82
+      ],
+      [
+        "航空",
+        60
+      ],
+      [
+        "铁路",
+        53
+      ],
+      [
+        "特种运输",
+        40
+      ],
+      [
+        "口岸",
+        32
+      ]
+    ],
+    "types": [
+      [
+        "场景Demo",
+        429
+      ],
+      [
+        "数据分析",
+        360
+      ],
+      [
+        "数据",
+        315
+      ],
+      [
+        "知识",
+        156
+      ],
+      [
+        "其他",
+        128
+      ],
+      [
+        "智能应用",
+        55
+      ],
+      [
+        "智能应用+数据产品",
+        54
+      ],
+      [
+        "场景 Demo",
+        51
+      ]
+    ]
+  },
+  "artifacts": {
+    "total": 3576,
+    "uploaders": 268,
+    "publicCount": 700,
+    "downloads": 1282,
+    "zeroDownloads": 3132,
+    "likes": 1802,
+    "shares": 418,
+    "formats": [
+      [
+        "zip",
+        2848
+      ],
+      [
+        "md",
+        289
+      ],
+      [
+        "html",
+        157
+      ],
+      [
+        "xlsx",
+        90
+      ],
+      [
+        "pdf",
+        75
+      ],
+      [
+        "docx",
+        58
+      ],
+      [
+        "png",
+        12
+      ],
+      [
+        "txt",
+        11
+      ]
+    ],
+    "qualityTiers": [
+      [
+        "low",
+        3200
+      ],
+      [
+        "normal",
+        305
+      ],
+      [
+        "premium",
+        43
+      ],
+      [
+        "junk",
+        28
+      ]
+    ],
+    "aiEvaluated": 3252,
+    "withVideo": 938,
+    "linkedToTask": 3345,
+    "totalSizeMB": 12010
+  },
+  "funnel": [
+    [
+      "任务曝光（有浏览）",
+      1854
+    ],
+    [
+      "被领取/执行",
+      554
+    ],
+    [
+      "有交付物",
+      1369
+    ],
+    [
+      "被验收",
+      14
+    ]
+  ],
+  "rates": {
+    "verifyRate": 0.72,
+    "deliverRate": 70.68,
+    "execRate": 0.57,
+    "avgViews": 10.37,
+    "zeroDownloadRate": 87.6,
+    "publicRate": 19.6,
+    "commentPerTask": 0.004
+  }
+}

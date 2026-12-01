@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>README</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>视频成片（占位 · 尚未录制）</h1>
+<blockquote>
+<p>状态：<strong>未录制</strong>。本目录只放交付规格与录前检查单，成片录好后直接把文件放进来，不用改任何其他文档。<br />
+脚本：<code>../路演脚本.md</code>（17 个分镜 / 2 分 58 秒）；演示操作：<code>../Demo演示脚本.md</code>（90 秒点击序列）。</p>
+</blockquote>
+<hr />
+<h2>一、成片规格（照这个交，不会返工）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>要求</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文件名</td>
+<td><code>赛题一_把验收做成增长引擎_180s.mp4</code></td>
+<td>中文文件名可，但上传前建议再备一份 ASCII 名 <code>track1_acceptance_180s.mp4</code></td>
+</tr>
+<tr>
+<td>时长</td>
+<td><strong>≤ 3 分 00 秒</strong>（脚本 2:58，留 2 秒余量）</td>
+<td>超 3 分钟按规则可能被截断</td>
+</tr>
+<tr>
+<td>分辨率</td>
+<td>1920×1080（16:9 横屏）</td>
+<td>手机竖屏不合规</td>
+</tr>
+<tr>
+<td>帧率</td>
+<td>25 fps（与脚本一致）</td>
+<td>30 fps 也可，但字幕时间轴要重算</td>
+</tr>
+<tr>
+<td>编码</td>
+<td>H.264 + AAC，MP4 容器</td>
+<td>导出预设：1080p / 8–12 Mbps</td>
+</tr>
+<tr>
+<td>体积</td>
+<td>建议 &lt; 200 MB</td>
+<td>超过就降码率，不要降分辨率</td>
+</tr>
+<tr>
+<td>声音</td>
+<td>人声 -6 dB 左右，无爆音；BGM 垫底 -22 dB</td>
+<td>无版权音乐，或用平台曲库</td>
+</tr>
+<tr>
+<td>字幕</td>
+<td>硬字幕（烧进画面）优先；同时保留 <code>180s.srt</code></td>
+<td>静音观看也能看懂</td>
+</tr>
+</tbody>
+</table>
+<h2>二、录前检查单（8 条，逐条打勾）</h2>
+<ul>
+<li>[ ] <code>console.html</code> 用最新版打开，地址栏不出现 <code>file:///</code> 以外的奇怪参数</li>
+<li>[ ] 浏览器缩放 100%，窗口 1500×1100 以上，隐藏书签栏</li>
+<li>[ ] 提前点开一次「P0 攻坚」与「验收包弹窗」，避免首次加载白屏</li>
+<li>[ ] 录屏软件 60 fps 录制、导出 25 fps（滚动更顺）</li>
+<li>[ ] 麦克风试录 10 秒，回放确认没有电流声</li>
+<li>[ ] 桌面上不留私人文件、聊天窗口、其他项目名</li>
+<li>[ ] 任务页截图与平台界面里出现的用户名，都是公开可见的（无隐私）</li>
+<li>[ ] 片尾 3 秒留队伍名 + 联系方式（与报名表一致）</li>
+</ul>
+<h2>三、时间轴（与脚本一致，录完对一遍）</h2>
+<table>
+<thead>
+<tr>
+<th>段落</th>
+<th>时间</th>
+<th>内容</th>
+<th>素材</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>钩子</td>
+<td>0:00—0:18</td>
+<td>三个数字：1,937 / 1,369 / 14</td>
+<td>黑底打字 + 数字卡</td>
+</tr>
+<tr>
+<td>诊断</td>
+<td>0:18—0:55</td>
+<td>四层漏斗，断点在第 4 层</td>
+<td><code>shots/v2-overview.png</code></td>
+</tr>
+<tr>
+<td>判断</td>
+<td>0:55—1:20</td>
+<td>不是拉新问题，是验收成本</td>
+<td>反常识三连</td>
+</tr>
+<tr>
+<td>产品</td>
+<td>1:20—2:05</td>
+<td>值班台 10 视图 + 验收包一页纸</td>
+<td>真机录屏 + <code>acceptance-pack-sample.html</code></td>
+</tr>
+<tr>
+<td>已做</td>
+<td>2:05—2:30</td>
+<td>5 条评论 + 9 个关注（真实留痕）</td>
+<td>任务页评论区截图</td>
+</tr>
+<tr>
+<td>计划</td>
+<td>2:30—2:50</td>
+<td>7 天目标与证据分级</td>
+<td>目标表</td>
+</tr>
+<tr>
+<td>收尾</td>
+<td>2:50—2:58</td>
+<td>一句话 + 队伍信息</td>
+<td>文字卡</td>
+</tr>
+</tbody>
+</table>
+<h2>四、录完自检（4 条）</h2>
+<ol>
+<li>时长 ≤ 3:00，且<strong>没有一帧</strong>出现未公开的后台数据或他人隐私。</li>
+<li>口播里的每个数字，都能在本包 <code>metrics.json</code> / <code>p0.json</code> 或平台公开接口里找到。</li>
+<li>提到"联名/合作"时，画面上有"拟议"字样（合规要求）。</li>
+<li>导出后在本机播放一遍，确认字幕不挡关键数字、声音不爆。</li>
+</ol>
+<hr />
+<h2>五、这个占位意味着什么</h2>
+<p>包里其它文档凡提到视频，都写成"待录制 / 占位"，不写成"已完成"。评委如果先翻文档再看视频，看到的是同一个状态，不会出现"文档说做完了、视频没有"的错位。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

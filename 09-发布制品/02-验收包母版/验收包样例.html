@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>验收包样例 · 进口车厘子全链路选址与路由优化方案</title>
+<style>
+:root{
+  --paper:#f3efe5; --card:#fbf8ef; --ink:#17221d; --muted:#6b7a72;
+  --green:#114f3f; --lime:#dce985; --amber:#df9637; --line:#d9d3c2;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#e8e3d6;color:var(--ink);
+  font-family:"Noto Serif SC","Source Han Serif SC",Georgia,"Songti SC",serif;}
+.page{width:210mm;min-height:297mm;margin:8mm auto;background:var(--paper);
+  padding:16mm 15mm 12mm;box-shadow:0 8px 30px rgba(23,34,29,.18);position:relative;}
+.sans{font-family:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;}
+.top{display:flex;justify-content:space-between;align-items:flex-start;
+  border-bottom:2px solid var(--ink);padding-bottom:7px;margin-bottom:14px}
+.brand{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:11px;
+  letter-spacing:.14em;color:var(--green);font-weight:700}
+.brand small{display:block;font-weight:400;color:var(--muted);letter-spacing:.06em;margin-top:3px}
+.meta{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:10px;
+  color:var(--muted);text-align:right;line-height:1.7}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px;letter-spacing:.01em}
+.sub{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:11.5px;
+  color:var(--muted);margin:0 0 12px}
+.kv{display:flex;flex-wrap:wrap;gap:18px;margin:0 0 14px;
+  font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:11px;color:var(--muted)}
+.kv b{color:var(--ink);font-size:15px;margin-right:3px}
+.verdict{background:var(--green);color:#f4f1e6;padding:13px 15px;border-left:6px solid var(--lime);margin-bottom:16px}
+.verdict .tag{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:10px;
+  letter-spacing:.18em;color:var(--lime);margin-bottom:6px}
+.verdict p{margin:0;font-size:13px;line-height:1.85}
+.verdict em{font-style:normal;color:var(--lime);font-weight:700}
+h2{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;
+  letter-spacing:.1em;margin:18px 0 7px;padding-left:8px;border-left:3px solid var(--amber)}
+table{width:100%;border-collapse:collapse;font-size:10.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top;line-height:1.5}
+th{background:#e9e4d4;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;
+  font-size:10px;letter-spacing:.04em;font-weight:700}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--green);font-weight:700}
+.part{color:var(--amber);font-weight:700}
+.no{color:#a2452f;font-weight:700}
+ul{margin:4px 0 0;padding-left:18px;font-size:11px;line-height:1.85}
+ul li{margin-bottom:3px}
+.steps{display:flex;gap:8px;margin-top:6px}
+.step{flex:1;background:var(--card);border:1px solid var(--line);padding:9px 10px}
+.step b{display:block;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;
+  font-size:10px;color:var(--green);letter-spacing:.08em;margin-bottom:4px}
+.step span{font-size:10.5px;line-height:1.6;color:#33413a}
+.foot{margin-top:14px;padding-top:8px;border-top:1px dashed var(--line);
+  font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:9px;color:var(--muted);line-height:1.7}
+.note{background:#f7f2e2;border:1px solid var(--line);padding:8px 10px;font-size:10.5px;line-height:1.7;margin-top:8px}
+.note b{color:#8a5a13}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none;width:auto;min-height:auto;padding:12mm 12mm}
+  @page{size:A4;margin:0}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="top">
+    <div class="brand">CLAWOPS · 运营值班台
+      <small>验收包 · 样例（v1 模板，字段留空即为待补）</small></div>
+    <div class="meta">快照 2026-11-11 16:30　·　包编号 OP-1111-01<br>值班台模板输出　·　一页纸，不需登录即可读</div>
+  </div>
+
+  <h1>进口车厘子全链路选址与路由优化方案</h1>
+  <p class="sub">发布者 aipy_user92078　·　悬赏 1,500 元　·　任务创建 2026-04-20　·　已挂起 58 天</p>
+
+  <div class="kv">
+    <span><b>15</b>件交付</span>
+    <span><b>13</b>件公开</span>
+    <span><b>4</b>次下载（合计）</span>
+    <span><b>0</b>条评论</span>
+    <span><b>0.72%</b>平台验收率</span>
+  </div>
+
+  <div class="verdict">
+    <div class="tag">一分钟结论</div>
+    <p>这单不是"没交东西"，是<em>交了 15 件、没人能在一分钟内看明白</em>：10 个同名 Markdown（15–25 KB）、3 个 84 KB 打包、1 个 7.5 MB 的文件名为"2"、1 个私有方案。要验收，得逐个点开比对——所以我们替您先比完：<em>建议以打包件 + 7.5 MB 件为准，10 个 md 视为中间稿</em>。</p>
+  </div>
+
+  <h2>一、交付清单（按类型归并，原始 15 件）</h2>
+  <table>
+    <thead><tr><th style="width:34%">交付物</th><th style="width:9%">件数</th><th style="width:11%">体积/件</th>
+      <th style="width:8%">公开</th><th style="width:9%">下载</th><th>内容判断与建议</th></tr></thead>
+    <tbody>
+      <tr><td>《进口车厘子全链路选址与路由优化方案》.md<br><span style="color:#6b7a72">同题 11 件，15–25 KB</span></td>
+        <td class="num">10</td><td class="num">15–25 KB</td><td>是</td><td class="num">3</td>
+        <td>正文型报告，多版本并存、文件名不含版本号。<b>建议：只认体积最大的一版为终稿</b>，其余标为过程稿。</td></tr>
+      <tr><td>（报告+Excel+PPT+路由Demo+供应商对比）.zip<br><span style="color:#6b7a72">同题 3 件，83–85 KB</span></td>
+        <td class="num">3</td><td class="num">84 KB</td><td>2 公 1 私</td><td class="num">1</td>
+        <td>打包件，标题即说明含 5 类产物。<b>建议：作为验收主件</b>，解压核对 5 项是否齐全。</td></tr>
+      <tr><td>文件名为"2"的压缩包</td><td class="num">1</td><td class="num">7.5 MB</td><td>否</td>
+        <td class="num">0</td><td>体积最大但不可读、命名无信息。<b>建议：向发布者确认是否为 Demo 源文件</b>，再决定是否计入。</td></tr>
+      <tr><td>《基于口岸政策与上海冷库资源的全流程销地选址及路由方案》</td>
+        <td class="num">1</td><td class="num">440 KB</td><td>否</td><td class="num">0</td>
+        <td>最贴题的一件，但未公开。<b>建议：请发布者设公开或授权查看</b>，否则无法作为验收依据。</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>口径</b>：件数与体积来自 <span class="sans">GET /api/artifacts?task_id=…</span> 公开元数据；"内容判断"基于文件名、格式、体积与任务描述，<b>未解压、未逐字阅读</b>——凡未读的，本包不写成"已核对"。</div>
+
+  <h2>二、需求对照（任务描述的 4 项要求）</h2>
+  <table>
+    <thead><tr><th style="width:36%">任务要求（原文提炼）</th><th style="width:10%">覆盖</th>
+      <th style="width:30%">对应交付</th><th>还缺什么</th></tr></thead>
+    <tbody>
+      <tr><td>整合口岸政策效率与上海冷库资源数据</td><td class="part">部分</td>
+        <td>10 个 md 之一（未标版本）</td><td>数据来源清单与采集日期未在文首给出</td></tr>
+      <tr><td>建立成本 / 时效 / 风险三维选址模型</td><td class="ok">已覆盖</td>
+        <td>打包 zip 内 Excel 对比表</td><td>权重设定依据需一页说明</td></tr>
+      <tr><td>三维路由 Demo（地图路径 / 节点流程 / 时间轴仿真）</td><td class="part">待确认</td>
+        <td>7.5 MB 压缩包（未公开）</td><td>需确认 Demo 可运行、附 30 秒录屏</td></tr>
+      <tr><td>供应商备选清单</td><td class="ok">已覆盖</td><td>打包 zip 内供应商对比页</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h2>三、三个缺口（按影响排序）</h2>
+  <ul>
+    <li><b>版本不可辨</b>：10 个同题文件、命名无版本号，验收人要在 10 个文件里找终稿——这是"验收成本"而不是"质量问题"，一条命名规范即可解决。</li>
+    <li><b>最贴题的一件看不到</b>：440 KB 的《基于口岸政策…》未公开，恰好是任务要求的选址正文。</li>
+    <li><b>Demo 不可验证</b>：7.5 MB 包未公开且命名为"2"，无法判断是否可运行；任务要求"三维路由 Demo"，这是关键交付。</li>
+  </ul>
+
+  <h2>四、一键验收（3 步，约 40 秒）</h2>
+  <div class="steps">
+    <div class="step"><b>STEP 1 · 看这一页</b><span>您已看完：15 件里哪 3 件是主件、哪 2 件要发布者补公开。</span></div>
+    <div class="step"><b>STEP 2 · 点开 2 件</b><span>打包 zip（84 KB）与 440 KB 方案；Demo 若可用，视为满足第 3 项要求。</span></div>
+    <div class="step"><b>STEP 3 · 点"验收"</b><span>在任务页把状态改为 verified；若只满足 3/4 项，可先评论列出缺口再验收。</span></div>
+  </div>
+
+  <div class="note" style="margin-top:12px"><b>我们能补的</b>：把 10 个 md 归并成 1 份带目录的终稿 PDF、给 Demo 录 30 秒演示、把供应商清单做成可筛选表格。以上三项在您确认后 24 小时内交付，不额外收费。</div>
+
+  <div class="foot">
+    本页为<b>样例</b>：数据取自 2026-11-11 16:30 平台公开接口快照，任务与发布者均为真实存在；"内容判断"为基于元数据的推断，已逐条标注未核验项。
+    生成链路：<span class="sans">metrics.mjs → p0.mjs → build-console.mjs → 本模板</span>　·　对应方案 4.3 节"验收包六件套"的第 1 件（一页纸对照表）。
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+name: 功能建议
+description: 提出新的视图、指标、脚本或文档改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      description: 先描述问题，不要直接跳到“加一个按钮”。
+      placeholder: 例如：评委需要在 3 分钟内判断某条任务是否值得先做
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你的建议
+      description: 可以是交互、指标、数据结构或文档结构。
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 影响范围
+      options:
+        - 值班台页面
+        - 数据脚本
+        - 指标口径
+        - 文档/路演材料
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案
+      description: 有没有更轻量、或更符合“零依赖/静态页面”约束的做法？
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 这个建议不依赖后端服务或第三方运行时依赖
+          required: false
+        - label: 这个建议不会引入个人信息或未脱敏数据
+          required: true

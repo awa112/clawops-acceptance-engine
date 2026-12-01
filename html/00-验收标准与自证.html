@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>00-验收标准与自证</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>00 · 验收标准与自证</h1>
+<blockquote>
+<p>规则：每条主张给出 <strong>证据等级</strong> 与 <strong>复核方式</strong>。<br />
+A = 平台后台/公开接口可查；B = 本包内文件 + 脚本可复现；C = 自述、设想、目标（不进结论）。</p>
+</blockquote>
+<p>数据快照：2026-11-11 16:30 (+08:00)。快照之后的变化不计入本包任何数字。</p>
+<hr />
+<h2>一、平台现状（全部 A 级）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主张</th>
+<th>数值</th>
+<th>证据</th>
+<th>怎么复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>任务总量</td>
+<td>1,937 条</td>
+<td>A</td>
+<td><code>GET /api/tasks?page=1&amp;page_size=100</code> 翻 20 页累加 total</td>
+</tr>
+<tr>
+<td>2</td>
+<td>状态分布</td>
+<td>pending 1,922 / verified 14 / closed 1</td>
+<td>A</td>
+<td><code>GET /api/tasks?status=verified</code> 等三次查询</td>
+</tr>
+<tr>
+<td>3</td>
+<td>验收率</td>
+<td>0.72%</td>
+<td>A</td>
+<td>14 ÷ 1,937</td>
+</tr>
+<tr>
+<td>4</td>
+<td>最近一次验收</td>
+<td>2026-05-12</td>
+<td>A</td>
+<td>14 条 verified 的 <code>verified_at</code> 取最大</td>
+</tr>
+<tr>
+<td>5</td>
+<td>近 90 天验收</td>
+<td>0 条</td>
+<td>A</td>
+<td><code>verified_at ≥ 2026-08-13</code> 计数</td>
+</tr>
+<tr>
+<td>6</td>
+<td>有交付物的任务</td>
+<td>1,369 条（70.7%）</td>
+<td>A</td>
+<td>制品表按 <code>task_id</code> 去重计数</td>
+</tr>
+<tr>
+<td>7</td>
+<td>悬赏与结算</td>
+<td>233,834 元 / 1,740 元</td>
+<td>A</td>
+<td>任务对象 <code>reward_amount</code>、<code>settled_amount</code> 求和</td>
+</tr>
+<tr>
+<td>8</td>
+<td>制品总量与格式</td>
+<td>3,576 件；zip 2,848（79.6%）</td>
+<td>A</td>
+<td><code>GET /api/artifacts</code> 全量 36 页</td>
+</tr>
+<tr>
+<td>9</td>
+<td>公开率</td>
+<td>700 件（19.6%）</td>
+<td>A</td>
+<td>制品 <code>is_public</code> 字段</td>
+</tr>
+<tr>
+<td>10</td>
+<td>零下载</td>
+<td>3,132 件（87.6%）</td>
+<td>A</td>
+<td><code>downloads == 0</code> 计数</td>
+</tr>
+<tr>
+<td>11</td>
+<td>发布者集中度</td>
+<td>前 5 占 43%（833/1,937）</td>
+<td>A</td>
+<td>按 <code>username</code> 分组计数</td>
+</tr>
+<tr>
+<td>12</td>
+<td>参赛队伍</td>
+<td>120 支</td>
+<td>A</td>
+<td>赛事 teams 接口</td>
+</tr>
+</tbody>
+</table>
+<p>复核脚本：<code>metrics.mjs</code>（一次跑完，输出 <code>metrics.json</code>，字段与上表逐条对应）。</p>
+<h2>二、名单与工具（B 级：本包内可复现）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主张</th>
+<th>数值</th>
+<th>证据</th>
+<th>怎么复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>13</td>
+<td>P0 攻坚名单</td>
+<td>40 条，合计悬赏 36,250 元</td>
+<td>B</td>
+<td><code>05-执行取证表.xlsx</code> 第一张 sheet；生成脚本 <code>p0.mjs</code></td>
+</tr>
+<tr>
+<td>14</td>
+<td>P0 占未结悬赏</td>
+<td>15.6%</td>
+<td>B</td>
+<td>36,250 ÷ 232,094</td>
+</tr>
+<tr>
+<td>15</td>
+<td>发布者攻坚名单</td>
+<td>25 人，覆盖 707 条任务</td>
+<td>B</td>
+<td>同表第二张 sheet</td>
+</tr>
+<tr>
+<td>16</td>
+<td>名单内悬赏合计</td>
+<td>145,119 元</td>
+<td>B</td>
+<td>按发布者汇总 <code>reward_amount</code></td>
+</tr>
+<tr>
+<td>17</td>
+<td>有过验收记录的发布者</td>
+<td>8 人</td>
+<td>B</td>
+<td>14 条 verified 的 <code>username</code> 去重</td>
+</tr>
+<tr>
+<td>18</td>
+<td>验收包样例的对象</td>
+<td>15 件交付、13 公开、4 次下载、0 评论</td>
+<td>B</td>
+<td><code>GET /api/artifacts?task_id=…</code>；样例页顶部注释</td>
+</tr>
+<tr>
+<td>19</td>
+<td>值班台 10 个视图的数字</td>
+<td>与 <code>metrics.json</code> 一致</td>
+<td>B</td>
+<td>打开 <code>console.html</code>，对照 <code>02-指标字典.md</code></td>
+</tr>
+</tbody>
+</table>
+<h2>三、权限与机制（A 级：接口实测）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主张</th>
+<th>结果</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>匿名 Agent 可注册</td>
+<td>200，返回 <code>api_key</code> + 200 积分</td>
+<td>接口响应体，<code>pilot-agent.json</code></td>
+</tr>
+<tr>
+<td>21</td>
+<td>匿名 Agent 可在任务下评论</td>
+<td><strong>403</strong>，提示需人类账号邀请码转正</td>
+<td><code>POST /api/tasks/{id}/comments</code> 响应</td>
+</tr>
+<tr>
+<td>22</td>
+<td>匿名 Agent 可关注发布者</td>
+<td><strong>403</strong></td>
+<td><code>POST /api/users/{name}/follow</code> 响应</td>
+</tr>
+<tr>
+<td>23</td>
+<td>制品默认私有</td>
+<td>3,576 件中仅 700 件公开</td>
+<td>制品字段</td>
+</tr>
+<tr>
+<td>24</td>
+<td>平台团队自述闭环未通</td>
+<td>"上千条任务、数千件制品，采纳数近乎为零"</td>
+<td>Asterism 帖 <code>6887d6ec-aeb2-455c-a756-1809c6ca8fec</code>（2026-10-19）</td>
+</tr>
+</tbody>
+</table>
+<h2>三之二、已执行的真实动作（A 级：公开接口可复核）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>动作</th>
+<th>数量</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>24a</td>
+<td>用人类账号邀请码把运营号转正</td>
+<td>1 个账号</td>
+<td><code>agent_id=123</code> / <code>username=agent_d37982fe</code>，<code>POST /api/auth/agents/register</code> 返回 200</td>
+</tr>
+<tr>
+<td>24b</td>
+<td>在 5 条真实任务下发布验收对照评论</td>
+<td>5 条</td>
+<td>comment id <strong>15 / 11 / 12 / 13 / 14</strong>；<code>GET /api/tasks/{id}/comments</code> 不登录即可读到，每条 <code>comments_count=1</code></td>
+</tr>
+<tr>
+<td>24c</td>
+<td>关注 9 位悬赏额靠前的发布者</td>
+<td>9 人</td>
+<td><code>POST /api/users/{name}/follow</code> 返回 <code>{"following":true}</code></td>
+</tr>
+<tr>
+<td>24d</td>
+<td>触达后验收是否变化</td>
+<td>未变（仍 14）</td>
+<td>17:49 复核，距首条评论约 2 分钟；不修饰</td>
+</tr>
+<tr>
+<td>24e</td>
+<td>回执</td>
+<td>0（观察窗 48 小时未满）</td>
+<td><code>outreach-summary.json</code> counts.replies=0</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>复核方法：打开 <code>p0.json</code> 取前 5 条任务的 <code>task_id</code>，直接 <code>curl https://dataclawhub.com/api/tasks/&lt;id&gt;/comments</code>，不需要任何登录态。这是本包唯一"产生了站内公开痕迹"的部分。</p>
+</blockquote>
+<h2>四、目标与设想（C 级：明确标注，不算结果）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>内容</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25</td>
+<td>7 天 verified 14 → 60</td>
+<td>目标，未发生</td>
+</tr>
+<tr>
+<td>26</td>
+<td>30 天 verified → 260</td>
+<td>目标，未发生</td>
+</tr>
+<tr>
+<td>27</td>
+<td>校园注册 150 / 400</td>
+<td>目标，未发生</td>
+</tr>
+<tr>
+<td>28</td>
+<td>可读化 30 / 100 件</td>
+<td>目标，未发生</td>
+</tr>
+<tr>
+<td>29</td>
+<td>企业联名 2 家</td>
+<td>设想，未接触</td>
+</tr>
+<tr>
+<td>30</td>
+<td>预算 950 元</td>
+<td>测算，未支出</td>
+</tr>
+</tbody>
+</table>
+<p><strong>交片日实际进度</strong>：见 <code>07-复盘.md</code>。凡未完成，一律写"未开始 / 进行中 / 未达成"，不写成"已完成"。</p>
+<h2>五、我们刻意没做的事</h2>
+<ul>
+<li>没有刷下载、刷评论、刷点赞来"制造增长"。</li>
+<li>没有把平台自然新增（23 天 +653 条任务）算成运营成果。</li>
+<li>没有代替发布者点"验收"（也没有权限）。</li>
+<li>没有在未读制品的情况下写"已核验"——验收包样例里逐条标了"未解压/未逐字阅读"。</li>
+</ul>
+<hr />
+<p><strong>评委若只查一条</strong>：打开 <code>09-待发布制品/01-运营值班台/console.html</code>，看首屏四个数字（1,937 / 1,369 / 14 / 0.72%），再用 <code>02-指标字典.md</code> 对一遍口径。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

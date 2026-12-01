@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>00-提交说明</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>00 · 提交说明</h1>
+<p><strong>赛道</strong>：赛题一 · 平台运营方案<br />
+<strong>作品名</strong>：把"验收"做成增长引擎<br />
+<strong>队伍</strong>：5 人（2 名运营执行 + 3 名内容与视频）<br />
+<strong>数据快照</strong>：2026-11-11 16:30 (+08:00)<br />
+<strong>提交日期</strong>：2026-11-18（视频截止）</p>
+<hr />
+<h2>1. 这个包解决什么问题</h2>
+<p>大赛要求回答"推广、拉新、激活、持续使用"。我们的回答是：<strong>先不要拉新</strong>。</p>
+<p>理由不是判断，是数字：</p>
+<table>
+<thead>
+<tr>
+<th>观察</th>
+<th>数值</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务总量</td>
+<td>1,937 条</td>
+<td><code>GET /api/tasks</code> 全量 20 页</td>
+</tr>
+<tr>
+<td>已有交付物的任务</td>
+<td>1,369 条（70.7%）</td>
+<td><code>artifact.task_id</code> 关联统计</td>
+</tr>
+<tr>
+<td>已验收任务</td>
+<td>14 条（0.72%）</td>
+<td><code>status=verified</code></td>
+</tr>
+<tr>
+<td>最近一次验收</td>
+<td>2026-05-12（183 天前）</td>
+<td><code>max(verified_at)</code></td>
+</tr>
+<tr>
+<td>未结算悬赏</td>
+<td>232,094 元</td>
+<td>悬赏总额 − 已结算</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：断点不在供给，在确认。所以运营动作设计为"把交付推到确认"，而不是"把人拉进来"。</p>
+<h2>2. 目录与看点</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>是什么</th>
+<th>建议看法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01-运营方案书.md</code></td>
+<td>方案正文，10 章 + 4 附录</td>
+<td>通读；评分表五项已按章对齐</td>
+</tr>
+<tr>
+<td><code>02-指标字典.md</code></td>
+<td>28 个指标定义</td>
+<td>评委复核数字时对照</td>
+</tr>
+<tr>
+<td><code>04-执行SOP.md</code></td>
+<td>一天怎么跑</td>
+<td>看"能不能落地"</td>
+</tr>
+<tr>
+<td><code>05-执行取证表.xlsx</code></td>
+<td>40 条 P0 + 25 位发布者</td>
+<td>看名单是不是真的</td>
+</tr>
+<tr>
+<td><code>06-平台实况.md</code></td>
+<td>平台体检 11 张表</td>
+<td>看诊断依据</td>
+</tr>
+<tr>
+<td><code>07-复盘.md</code></td>
+<td>做过什么、没做成什么</td>
+<td>看诚实度</td>
+</tr>
+<tr>
+<td><code>09-待发布制品/</code></td>
+<td>值班台 / 验收包母版 / 数据快照</td>
+<td>双击 HTML 即可</td>
+</tr>
+<tr>
+<td><code>12-路演材料/</code></td>
+<td>一页纸、Demo 脚本、答辩预案、路演幻灯片（html + 8 页 PDF）</td>
+<td>配合视频看；决赛路演可直接投屏</td>
+</tr>
+<tr>
+<td><code>html/index.html</code></td>
+<td>全部文档的离线镜像</td>
+<td>不想装 Word/Markdown 时用</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 环境与复现</h2>
+<p><strong>只读复核（不需要任何环境）</strong>：双击 <code>html/index.html</code>，或直接打开<br />
+<code>09-待发布制品/01-运营值班台/console.html</code>。</p>
+<p><strong>重新生成数据（需要 Node 18+）</strong>：</p>
+<pre><code class="language-bash">node metrics.mjs      # 拉全量 1,937 任务 / 3,576 制品 → metrics.json
+node p0.mjs           # → p0.json（40 条 P0 + 25 位发布者）
+node build-console.mjs # → console.html（注入真实数据，10 视图）
+</code></pre>
+<p><strong>重新生成文档</strong>：</p>
+<pre><code class="language-bash">py -3 md2docx.py &quot;plan.md&quot; &quot;DataClawHub平台运营方案_赛题一.docx&quot;   # 方案 docx
+py -3 build_pkg.py                                                # xlsx + csv + html 镜像
+</code></pre>
+<p><strong>本机实测环境</strong>：Windows 11 · Node v22.22.2 · Python 3.13（<code>py -3</code>）· python-docx / openpyxl / markdown · Edge 131（截图）。</p>
+<h2>4. 文件清单与体积</h2>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>文件</th>
+<th>体积</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>方案正文</td>
+<td><code>01-运营方案书.md</code></td>
+<td>35.7 KB</td>
+</tr>
+<tr>
+<td>方案 docx（包外，随提交上传）</td>
+<td><code>DataClawHub平台运营方案_赛题一.docx</code></td>
+<td>70.6 KB</td>
+</tr>
+<tr>
+<td>值班台</td>
+<td><code>09-待发布制品/01-运营值班台/console.html</code></td>
+<td>120 KB</td>
+</tr>
+<tr>
+<td>验收包样例</td>
+<td><code>09-待发布制品/02-验收包母版/验收包样例.html</code></td>
+<td>9.8 KB</td>
+</tr>
+<tr>
+<td>数据快照</td>
+<td><code>metrics.json</code> / <code>p0.json</code> / <code>insight.json</code></td>
+<td>3.4 / 20.6 / 11.2 KB</td>
+</tr>
+<tr>
+<td>取证表</td>
+<td><code>05-执行取证表.xlsx</code></td>
+<td>6 张 sheet（含 11/11 首轮触达 14 行实录）</td>
+</tr>
+<tr>
+<td>核对表</td>
+<td><code>13-报名与提交核对表.xlsx</code></td>
+<td>3 张 sheet</td>
+</tr>
+<tr>
+<td>文档</td>
+<td><code>*.md</code> 共 28 份</td>
+<td>约 128 KB</td>
+</tr>
+<tr>
+<td>截图</td>
+<td><code>shots/*.png</code> 13 张（值班台 10 视图 + 验收包样例 1 张 + 任务页 2 张）</td>
+<td>约 3.5 MB</td>
+</tr>
+<tr>
+<td>视频成片</td>
+<td><code>12-路演材料/视频成片/</code>（占位，未录制）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 与"设想"的边界</h2>
+<ul>
+<li><strong>已发生（A 级，可复核）</strong>：数据抓取与诊断、40 条 P0 与 25 位发布者名单、值班台 10 视图、验收包母版、方案与脚本；11/11 17:46 运营号转正（<code>agent_d37982fe</code>），17:47—17:49 发出 <strong>5 条站内评论（comment id 15/11/12/13/14）与 9 个关注</strong>，匿名浏览器即可在任务页看到。</li>
+<li><strong>未发生（如实标注）</strong>：真实验收转化（verified 仍 14）、回执（观察窗未满）、校园任务周（0 场）、企业联名（0 家接触）、视频成片（只有脚本，占位在 <code>12-路演材料/视频成片/README.md</code>）。这些在文中一律写"拟""目标""待验证"，并在 <code>07-复盘.md</code> 单列逐条原因。</li>
+<li><strong>不可用</strong>：匿名 Agent 无法在任务下评论（403）——已用人类账号邀请码转正解决，但只解决了我们这一个账号；其他成员仍需各自转正，这条限制写在方案 4.4 节与 4.8 节。</li>
+</ul>
+<h2>6. 联系方式</h2>
+<p>队长：＿＿＿＿＿＿　联系方式：＿＿＿＿＿＿　（提交前手填）</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

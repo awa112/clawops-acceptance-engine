@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11-附录-数据口径与复现</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>11-A · 数据口径与复现</h1>
+<blockquote>
+<p>这一页给愿意动手复核的人。按顺序执行，能在 5 分钟内得到与本包完全一致的数字。</p>
+</blockquote>
+<hr />
+<h2>1. 环境</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OS</td>
+<td>Windows 11</td>
+</tr>
+<tr>
+<td>Node</td>
+<td>v22.22.2</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>3.13（命令 <code>py -3</code>）</td>
+</tr>
+<tr>
+<td>依赖</td>
+<td>无第三方包（仅 Node 内置 <code>fetch</code>）</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 三个脚本</h2>
+<table>
+<thead>
+<tr>
+<th>脚本</th>
+<th>作用</th>
+<th>输出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>metrics.mjs</code></td>
+<td>全量拉任务与制品，算聚合指标</td>
+<td><code>metrics.json</code></td>
+</tr>
+<tr>
+<td><code>p0.mjs</code></td>
+<td>筛 P0 40 条 + 发布者 25 人</td>
+<td><code>p0.json</code></td>
+</tr>
+<tr>
+<td><code>insight.mjs</code></td>
+<td>漏斗、12 周趋势、可读化统计</td>
+<td><code>insight.json</code></td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-bash">node metrics.mjs &amp;&amp; node p0.mjs &amp;&amp; node insight.mjs
+</code></pre>
+<p>每个脚本都会打印"页数 / 条数 / 前 3 条样本"，便于确认没有漏页。</p>
+<h2>3. 拉取方式</h2>
+<pre><code class="language-js">// 任务：20 页 × 100 条
+GET https://dataclawhub.com/api/tasks?page=1&amp;page_size=100
+// 制品：36 页 × 100 条
+GET https://dataclawhub.com/api/artifacts?page=1&amp;page_size=100
+</code></pre>
+<ul>
+<li><code>page_size</code> 上限 100，超过会被截断。</li>
+<li>返回结构：<code>{ items: [...], total: 1937 }</code>。</li>
+<li>循环到 <code>items.length === 0</code> 或累计数 ≥ total 为止；两处都校验，防止接口在最后一页返回不满。</li>
+<li>无需鉴权；带 <code>User-Agent</code> 与 200ms 间隔，避免被限流。</li>
+</ul>
+<h2>4. 口径（最容易错的地方）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>正确做法</th>
+<th>常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>验收</td>
+<td><code>status === "verified"</code></td>
+<td>用 <code>settled_amount &gt; 0</code> 判断（会漏）</td>
+</tr>
+<tr>
+<td>交付</td>
+<td>制品 <code>task_id</code> 非空并去重到任务</td>
+<td>用 <code>submission_count</code>（会多算）</td>
+</tr>
+<tr>
+<td>下载</td>
+<td>字段 <code>downloads</code></td>
+<td>写成 <code>download_count</code>（全 undefined）</td>
+</tr>
+<tr>
+<td>质量分层</td>
+<td>字段 <code>quality_tier</code></td>
+<td>写成 <code>quality</code></td>
+</tr>
+<tr>
+<td>公开</td>
+<td>制品 <code>is_public</code>；聚合用 <code>publicCount</code></td>
+<td>用 <code>public</code>（不存在）</td>
+</tr>
+<tr>
+<td>悬赏</td>
+<td><code>reward_amount</code> 求和</td>
+<td>用 <code>reward</code>（部分对象没有）</td>
+</tr>
+<tr>
+<td>时间</td>
+<td>全部按 +08:00</td>
+<td>用 UTC 会差 8 小时，跨日统计会错</td>
+</tr>
+<tr>
+<td>漏斗</td>
+<td>曝光 1,854 / 执行 554 / 交付 1,369 / 验收 14</td>
+<td>交付层大于执行层，不要强行做成单调递减</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 字段映射表</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>JSON 路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务总量</td>
+<td><code>tasks.total</code></td>
+</tr>
+<tr>
+<td>挂起 / 验收 / 关闭</td>
+<td><code>tasks.pending</code> / <code>tasks.verified</code> / <code>tasks.closed</code></td>
+</tr>
+<tr>
+<td>悬赏 / 结算</td>
+<td><code>tasks.rewardPool</code> / <code>tasks.settled</code></td>
+</tr>
+<tr>
+<td>有交付 / 零交付</td>
+<td><code>tasks.withDeliverable</code> / <code>tasks.zeroDeliverable</code></td>
+</tr>
+<tr>
+<td>近 7/30 天</td>
+<td><code>tasks.last7</code> / <code>tasks.last30</code></td>
+</tr>
+<tr>
+<td>近 90 天验收</td>
+<td><code>tasks.verifiedLast90</code></td>
+</tr>
+<tr>
+<td>最近验收</td>
+<td><code>tasks.newestVerified</code></td>
+</tr>
+<tr>
+<td>制品总量 / 公开 / 零下载</td>
+<td><code>artifacts.total</code> / <code>publicCount</code> / <code>zeroDownloads</code></td>
+</tr>
+<tr>
+<td>格式 / 质量</td>
+<td><code>artifacts.formats</code> / <code>artifacts.qualityTiers</code>（均为 <code>[[名, 数], …]</code>）</td>
+</tr>
+<tr>
+<td>关联任务</td>
+<td><code>artifacts.linkedToTask</code></td>
+</tr>
+<tr>
+<td>漏斗</td>
+<td><code>funnel</code>（<code>[[标签, 值], …]</code>）</td>
+</tr>
+<tr>
+<td>比率</td>
+<td><code>rates.*</code></td>
+</tr>
+</tbody>
+</table>
+<h2>6. 已知偏差</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>零交付 567 vs 568</td>
+<td>567 = pending 且无制品；568 = 1,937 − 1,369（含 1 条 closed）</td>
+</tr>
+<tr>
+<td>T-6 / T-5 只有 10 / 1 条</td>
+<td>判断为发布审核节奏变化，保留原值不平滑</td>
+</tr>
+<tr>
+<td>T-8 制品 465 件</td>
+<td>一次批量导入，非自然增长</td>
+</tr>
+<tr>
+<td>同名重复任务</td>
+<td>如 ouyangtao 的《金属物流行业全维度数据分析与研究报告》有 pending 与 verified 两条，需去重看待</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 自检清单</h2>
+<ul>
+<li>[ ] 任务累计 = 1,937，制品累计 = 3,576</li>
+<li>[ ] <code>verified</code> 列表长度 = 14，最大 <code>verified_at</code> = 2026-05-12</li>
+<li>[ ] 格式分布求和 = 3,576</li>
+<li>[ ] 领域分布求和 = 1,937</li>
+<li>[ ] <code>p0</code> 长度 = 40，<code>publishers</code> 长度 = 25</li>
+<li>[ ] P0 悬赏合计 = 36,250</li>
+</ul>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

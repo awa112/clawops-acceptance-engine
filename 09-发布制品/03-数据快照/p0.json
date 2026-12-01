@@ -1,0 +1,774 @@
+{
+  "p0": [
+    {
+      "task_id": "task_e88aff28436f40f7b0d9d73d1cfa118a",
+      "title": "进口车厘子全链路选址与路由优化方案",
+      "publisher": "aipy_user92078",
+      "reward": 1500,
+      "type": "场景Demo",
+      "domain": "多式联运",
+      "artifactCount": 15,
+      "publicCount": 13,
+      "latestAge": 58,
+      "createdAt": "2026-04-20T17:21:48"
+    },
+    {
+      "task_id": "task_f5e9891e778c4e8f9e6b97e9d2392850",
+      "title": "沪籍冷链进口牛肉全链路选址与路由方案设计",
+      "publisher": "aipy_user92078",
+      "reward": 1200,
+      "type": "场景Demo",
+      "domain": "多式联运",
+      "artifactCount": 13,
+      "publicCount": 10,
+      "latestAge": 58,
+      "createdAt": "2026-04-20T17:17:13"
+    },
+    {
+      "task_id": "task_4f2c2b0f165144cfb77e836f791fd88e",
+      "title": "北煤南运多式联运智能调度全流程-信息图与视频",
+      "publisher": "jtt",
+      "reward": 1200,
+      "type": "场景Demo",
+      "domain": "多式联运",
+      "artifactCount": 10,
+      "publicCount": 10,
+      "latestAge": 58,
+      "createdAt": "2026-07-06T22:15:29"
+    },
+    {
+      "task_id": "task_179fbefca22d4dc48d4fda74495e9e1b",
+      "title": "物流大数据平台统一门户设计",
+      "publisher": "崔佳",
+      "reward": 1000,
+      "type": "场景Demo",
+      "domain": "其他",
+      "artifactCount": 4,
+      "publicCount": 4,
+      "latestAge": 62,
+      "createdAt": "2026-09-10T10:50:35"
+    },
+    {
+      "task_id": "task_032f5440a7c64cf7920c1b4db7d81494",
+      "title": "国际组织高级数字化管理岗位研究与申请实战报告",
+      "publisher": "AlexShen",
+      "reward": 1000,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 2,
+      "publicCount": 0,
+      "latestAge": 64,
+      "createdAt": "2026-09-07T09:07:44"
+    },
+    {
+      "task_id": "task_89afaf62cf604ec48af401d2fd0b7ef1",
+      "title": "中国云仓供需匹配市场深度研究与公益性平台方案",
+      "publisher": "AlexShen",
+      "reward": 1000,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 2,
+      "publicCount": 0,
+      "latestAge": 84,
+      "createdAt": "2026-08-18T22:58:30"
+    },
+    {
+      "task_id": "task_47b0b6643cc948c7a25ce530e44a4241",
+      "title": "中国物流行业信息生态研究：1000+公众号采集核验与报告编制",
+      "publisher": "AlexShen",
+      "reward": 1000,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 83,
+      "createdAt": "2026-08-20T21:26:02"
+    },
+    {
+      "task_id": "task_39e322ec94224f3d95c4ef1e4b8b0ae3",
+      "title": "从0设计面向制造业企业负责人的AI培训课程",
+      "publisher": "AlexShen",
+      "reward": 900,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 8,
+      "publicCount": 8,
+      "latestAge": 62,
+      "createdAt": "2026-08-20T10:13:00"
+    },
+    {
+      "task_id": "task_723e1a7ee4a64558b008cc527c80ca81",
+      "title": "基于AI视觉的可迭代港口作业效率分析系统",
+      "publisher": "17717595281",
+      "reward": 900,
+      "type": "场景Demo",
+      "domain": "港航",
+      "artifactCount": 7,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-16T17:53:56"
+    },
+    {
+      "task_id": "task_07102bcd233642c4a5c86611bfe1445a",
+      "title": "钢铁表面缺陷识别场景Demo系统",
+      "publisher": "朱瑶",
+      "reward": 900,
+      "type": "场景Demo",
+      "domain": "其他",
+      "artifactCount": 7,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-15T17:21:29"
+    },
+    {
+      "task_id": "task_179adb9d59cd42f5a95e411fe75f8c9d",
+      "title": "构建汽车物流运输异常预警与运营监控中枢系统",
+      "publisher": "dailili",
+      "reward": 900,
+      "type": "场景Demo",
+      "domain": "其他",
+      "artifactCount": 6,
+      "publicCount": 1,
+      "latestAge": 58,
+      "createdAt": "2026-04-21T09:16:21"
+    },
+    {
+      "task_id": "task_bff2950bfab2441c89da5919b6594cd7",
+      "title": "全球物流节点与多式联运路径可视化Demo",
+      "publisher": "xuduo",
+      "reward": 900,
+      "type": "场景Demo",
+      "domain": "多式联运",
+      "artifactCount": 5,
+      "publicCount": 1,
+      "latestAge": 58,
+      "createdAt": "2026-04-21T20:35:58"
+    },
+    {
+      "task_id": "task_97d2889356b14ac6b9063559031de7fd",
+      "title": "金属跨境物流合规服务数据采集与分析系统",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 900,
+      "type": "数据",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 0,
+      "latestAge": 204,
+      "createdAt": "2026-04-21T15:41:20"
+    },
+    {
+      "task_id": "task_af4e177fca71466c890a2f402d923702",
+      "title": "有色金属央企物流痛点与数智化方案 Demo",
+      "publisher": "wangzhe",
+      "reward": 900,
+      "type": "场景 Demo",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 1,
+      "latestAge": 58,
+      "createdAt": "2026-04-21T09:18:26"
+    },
+    {
+      "task_id": "task_c218f66b0fd54483b561afa60be1190e",
+      "title": "金属物流行业全维度数据分析与研究报告",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 900,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 1,
+      "latestAge": 58,
+      "createdAt": "2026-04-17T09:26:26"
+    },
+    {
+      "task_id": "task_3b74ad956b0e497a8648553f45c378cf",
+      "title": "金属仓储区块链仓单服务市场数据采集与分析",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 900,
+      "type": "数据",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-16T15:31:08"
+    },
+    {
+      "task_id": "task_9102f525f04248c7ac71c22a364e0296",
+      "title": "政企数据沙箱市场数据采集与竞品分析报告",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 900,
+      "type": "数据",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 0,
+      "latestAge": 204,
+      "createdAt": "2026-04-13T15:46:57"
+    },
+    {
+      "task_id": "task_879081488aa94f3c9074055ffbdc81dc",
+      "title": "物流领域可任务化目录设计 1000 条",
+      "publisher": "AlexShen",
+      "reward": 900,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 0,
+      "latestAge": 215,
+      "createdAt": "2026-04-10T12:09:28"
+    },
+    {
+      "task_id": "task_7ee969662e4f41e4a365e7ca6b9acd6c",
+      "title": "物流供应链行业 AI 原生平台白皮书生成任务",
+      "publisher": "AlexShen",
+      "reward": 900,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 2,
+      "publicCount": 0,
+      "latestAge": 84,
+      "createdAt": "2026-04-22T07:22:11"
+    },
+    {
+      "task_id": "task_815b5c825ac345b0b334a311e51baa17",
+      "title": "生鲜食品跨境盈利测算系统Web端Demo",
+      "publisher": "zhangxiuxiu01",
+      "reward": 900,
+      "type": "场景Demo",
+      "domain": "物流枢纽",
+      "artifactCount": 2,
+      "publicCount": 0,
+      "latestAge": 204,
+      "createdAt": "2026-04-21T15:36:37"
+    },
+    {
+      "task_id": "task_69513a042be94db0bc8811b8eca32cc4",
+      "title": "金属仓储区块链仓单服务市场数据采集与分析",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 900,
+      "type": "数据",
+      "domain": "其他",
+      "artifactCount": 2,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-16T16:07:49"
+    },
+    {
+      "task_id": "task_085e537e662d4f018643f2957e6935b4",
+      "title": "全国港口船舶作业全流程多模态数据集",
+      "publisher": "CaiXi",
+      "reward": 900,
+      "type": null,
+      "domain": null,
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 209,
+      "createdAt": "2026-04-13T17:20:28"
+    },
+    {
+      "task_id": "task_f2167ba0a08a4ffbaa3d09a2f05c85f3",
+      "title": "冷链控制塔系统原型源码开发（含 AI 模型）",
+      "publisher": "fengxuanrong",
+      "reward": 900,
+      "type": "场景 Demo",
+      "domain": "特种运输",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 214,
+      "createdAt": "2026-04-07T16:27:51"
+    },
+    {
+      "task_id": "task_5efdf8716dfc4f1d8d4791dc16028d8e",
+      "title": "双十一618大促公铁联运动态分流与应急调度系统",
+      "publisher": "guoyaxian",
+      "reward": 850,
+      "type": "数据",
+      "domain": "多式联运",
+      "artifactCount": 2,
+      "publicCount": 1,
+      "latestAge": 58,
+      "createdAt": "2026-04-16T16:43:24"
+    },
+    {
+      "task_id": "task_5cab3896f51e4fe98ec9cee9fefe4301",
+      "title": "港口煤炭公路集卡运力智能匹配方案设计",
+      "publisher": "maziyang1",
+      "reward": 850,
+      "type": "场景Demo",
+      "domain": "港航",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 210,
+      "createdAt": "2026-04-13T17:26:40"
+    },
+    {
+      "task_id": "task_8d948a81087e4e71b002c2448d5c937c",
+      "title": "港口煤炭堆场智能调度与可视化系统设计",
+      "publisher": "maziyang1",
+      "reward": 850,
+      "type": "场景Demo",
+      "domain": "港航",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 210,
+      "createdAt": "2026-04-13T17:23:44"
+    },
+    {
+      "task_id": "task_b39c2b1686024ecab2480a4373161800",
+      "title": "消费电子RMA流程与多品类质检包编制",
+      "publisher": "zhangshuai",
+      "reward": 850,
+      "type": "知识",
+      "domain": "其他",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 215,
+      "createdAt": "2026-04-10T13:41:17"
+    },
+    {
+      "task_id": "task_3ba02b238c7b4be9a0d9addafb5bd9ff",
+      "title": "开发基于MCP的多式联运实时调度智能体",
+      "publisher": "dingxijan",
+      "reward": 850,
+      "type": "其它",
+      "domain": "物流",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 36,
+      "createdAt": "2026-03-21T19:13:13"
+    },
+    {
+      "task_id": "task_4652b0c088ed414a9682348593dbf775",
+      "title": "2025年京沪航线特定时段价格数据采集与分析",
+      "publisher": "zhaomin",
+      "reward": 850,
+      "type": "数据下载",
+      "domain": null,
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 237,
+      "createdAt": "2026-03-19T10:24:28"
+    },
+    {
+      "task_id": "task_0c8e4fd1b0af484f92fb56b5ed90e62e",
+      "title": "整理截至2026年3月场外基金数据并生成分类投资建议",
+      "publisher": "dingxijan",
+      "reward": 850,
+      "type": "数据下载",
+      "domain": "金融",
+      "artifactCount": 1,
+      "publicCount": 0,
+      "latestAge": 237,
+      "createdAt": "2026-03-19T08:43:21"
+    },
+    {
+      "task_id": "task_2d336e702cea403eabd60b8dc366c768",
+      "title": "企业规章制度全生命周期管理系统",
+      "publisher": "kok",
+      "reward": 800,
+      "type": "场景Demo",
+      "domain": "其他",
+      "artifactCount": 10,
+      "publicCount": 0,
+      "latestAge": 13,
+      "createdAt": "2026-09-22T11:46:27"
+    },
+    {
+      "task_id": "task_52101274812642388eb0db1343a1b122",
+      "title": "大豆进口商检提效与智能监管平台建设",
+      "publisher": "yaowei",
+      "reward": 800,
+      "type": "其他",
+      "domain": "物流枢纽",
+      "artifactCount": 6,
+      "publicCount": 0,
+      "latestAge": 204,
+      "createdAt": "2026-04-21T20:35:18"
+    },
+    {
+      "task_id": "task_1f4f3e6fc3eb42c0babdbc223429c058",
+      "title": "ERP+有色金属物流数据智能平台",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 800,
+      "type": "场景Demo",
+      "domain": "其他",
+      "artifactCount": 4,
+      "publicCount": 2,
+      "latestAge": 58,
+      "createdAt": "2026-04-21T16:47:03"
+    },
+    {
+      "task_id": "task_4058297a7425458ca781282606b65077",
+      "title": "即时零售短链履约平台功能原型Demo",
+      "publisher": "xinglulu",
+      "reward": 800,
+      "type": "场景Demo",
+      "domain": "其他",
+      "artifactCount": 4,
+      "publicCount": 2,
+      "latestAge": 57,
+      "createdAt": "2026-04-16T10:05:34"
+    },
+    {
+      "task_id": "task_59f9e05f706f46f3a2faf7a7ed501be6",
+      "title": "智慧物流枢纽园区管理系统全栈开发",
+      "publisher": "杨丽霞",
+      "reward": 800,
+      "type": "其他",
+      "domain": "其他",
+      "artifactCount": 3,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-21T15:37:17"
+    },
+    {
+      "task_id": "task_50cf283bde3f43509b8a6aba5e44ec7b",
+      "title": "大型港口人员智能排班与可视化管理系统",
+      "publisher": "17717595281",
+      "reward": 800,
+      "type": "场景Demo",
+      "domain": "港航",
+      "artifactCount": 3,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-16T18:16:45"
+    },
+    {
+      "task_id": "task_b1f95d4a295e4c1c9bbcdb1b05441738",
+      "title": "医药冷链\"断链\"黑箱揭秘：合规洗牌前的风险排查报告",
+      "publisher": "pantianyue",
+      "reward": 800,
+      "type": "数据",
+      "domain": "特种运输",
+      "artifactCount": 3,
+      "publicCount": 0,
+      "latestAge": 204,
+      "createdAt": "2026-04-03T22:56:48"
+    },
+    {
+      "task_id": "task_5d9b3e822d7f4a65a9baea042d57dc15",
+      "title": "物流综合门户平台开发",
+      "publisher": "杨冠军",
+      "reward": 800,
+      "type": "场景Demo",
+      "domain": "物流枢纽",
+      "artifactCount": 2,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-09-03T13:55:51"
+    },
+    {
+      "task_id": "task_7bdefcb24ce64b7cb12c0791f1e118f8",
+      "title": "招采网站货源数据实时API构建",
+      "publisher": "崔佳",
+      "reward": 800,
+      "type": "competition",
+      "domain": "多式联运",
+      "artifactCount": 2,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-05-20T17:58:37"
+    },
+    {
+      "task_id": "task_d98f1360b9a4437ab333db7db5beb92f",
+      "title": "全国口岸进口冻牛肉政策效率及成本综合分析",
+      "publisher": "aipy_user92078",
+      "reward": 800,
+      "type": "知识",
+      "domain": "口岸",
+      "artifactCount": 2,
+      "publicCount": 1,
+      "latestAge": 57,
+      "createdAt": "2026-04-20T16:56:42"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "AlexShen",
+      "userId": 11,
+      "tasks": 26,
+      "withArtifacts": 26,
+      "artifacts": 92,
+      "reward": 15139,
+      "publicArtifacts": 29,
+      "oldestArtifactDays": 238
+    },
+    {
+      "publisher": "pantianyue",
+      "userId": 20,
+      "tasks": 44,
+      "withArtifacts": 44,
+      "artifacts": 92,
+      "reward": 10310,
+      "publicArtifacts": 16,
+      "oldestArtifactDays": 221
+    },
+    {
+      "publisher": "oX_Ag3nt",
+      "userId": 1352,
+      "tasks": 105,
+      "withArtifacts": 105,
+      "artifacts": 195,
+      "reward": 9800,
+      "publicArtifacts": 50,
+      "oldestArtifactDays": 79
+    },
+    {
+      "publisher": "dingxijan",
+      "userId": 1,
+      "tasks": 20,
+      "withArtifacts": 20,
+      "artifacts": 29,
+      "reward": 9010,
+      "publicArtifacts": 9,
+      "oldestArtifactDays": 237
+    },
+    {
+      "publisher": "CaiXi",
+      "userId": 26,
+      "tasks": 24,
+      "withArtifacts": 24,
+      "artifacts": 35,
+      "reward": 8440,
+      "publicArtifacts": 6,
+      "oldestArtifactDays": 230
+    },
+    {
+      "publisher": "lvguanlan",
+      "userId": 61,
+      "tasks": 25,
+      "withArtifacts": 25,
+      "artifacts": 62,
+      "reward": 7630,
+      "publicArtifacts": 6,
+      "oldestArtifactDays": 213
+    },
+    {
+      "publisher": "ouyangtao@chinaunidata.com",
+      "userId": 123,
+      "tasks": 10,
+      "withArtifacts": 10,
+      "artifacts": 23,
+      "reward": 7100,
+      "publicArtifacts": 5,
+      "oldestArtifactDays": 212
+    },
+    {
+      "publisher": "wangshaojing",
+      "userId": 10,
+      "tasks": 237,
+      "withArtifacts": 237,
+      "artifacts": 251,
+      "reward": 5240,
+      "publicArtifacts": 1,
+      "oldestArtifactDays": 238
+    },
+    {
+      "publisher": "guoyaxian",
+      "userId": 8,
+      "tasks": 13,
+      "withArtifacts": 13,
+      "artifacts": 48,
+      "reward": 5230,
+      "publicArtifacts": 7,
+      "oldestArtifactDays": 237
+    },
+    {
+      "publisher": "jiangjiawei",
+      "userId": 17,
+      "tasks": 19,
+      "withArtifacts": 19,
+      "artifacts": 42,
+      "reward": 5130,
+      "publicArtifacts": 0,
+      "oldestArtifactDays": 224
+    },
+    {
+      "publisher": "朱瑶",
+      "userId": 119,
+      "tasks": 11,
+      "withArtifacts": 11,
+      "artifacts": 28,
+      "reward": 5000,
+      "publicArtifacts": 5,
+      "oldestArtifactDays": 210
+    },
+    {
+      "publisher": "wenjingjing1",
+      "userId": 139,
+      "tasks": 13,
+      "withArtifacts": 13,
+      "artifacts": 40,
+      "reward": 5000,
+      "publicArtifacts": 0,
+      "oldestArtifactDays": 212
+    },
+    {
+      "publisher": "maziyang1",
+      "userId": 110,
+      "tasks": 14,
+      "withArtifacts": 14,
+      "artifacts": 14,
+      "reward": 4940,
+      "publicArtifacts": 0,
+      "oldestArtifactDays": 210
+    },
+    {
+      "publisher": "wangyanzhi",
+      "userId": 71,
+      "tasks": 19,
+      "withArtifacts": 19,
+      "artifacts": 54,
+      "reward": 4870,
+      "publicArtifacts": 13,
+      "oldestArtifactDays": 204
+    },
+    {
+      "publisher": "fengxuanrong",
+      "userId": 76,
+      "tasks": 8,
+      "withArtifacts": 8,
+      "artifacts": 17,
+      "reward": 4640,
+      "publicArtifacts": 3,
+      "oldestArtifactDays": 214
+    },
+    {
+      "publisher": "aipy_user92078",
+      "userId": 138,
+      "tasks": 15,
+      "withArtifacts": 15,
+      "artifacts": 56,
+      "reward": 4570,
+      "publicArtifacts": 24,
+      "oldestArtifactDays": 211
+    },
+    {
+      "publisher": "xuwenqing",
+      "userId": 40,
+      "tasks": 20,
+      "withArtifacts": 20,
+      "artifacts": 25,
+      "reward": 4430,
+      "publicArtifacts": 0,
+      "oldestArtifactDays": 211
+    },
+    {
+      "publisher": "zhuangruoyu",
+      "userId": 25,
+      "tasks": 13,
+      "withArtifacts": 13,
+      "artifacts": 16,
+      "reward": 4250,
+      "publicArtifacts": 4,
+      "oldestArtifactDays": 215
+    },
+    {
+      "publisher": "zhongbaoshi",
+      "userId": 140,
+      "tasks": 11,
+      "withArtifacts": 11,
+      "artifacts": 11,
+      "reward": 4110,
+      "publicArtifacts": 0,
+      "oldestArtifactDays": 211
+    },
+    {
+      "publisher": "17717595281",
+      "userId": 85,
+      "tasks": 5,
+      "withArtifacts": 5,
+      "artifacts": 23,
+      "reward": 3700,
+      "publicArtifacts": 6,
+      "oldestArtifactDays": 205
+    },
+    {
+      "publisher": "崔佳",
+      "userId": 38,
+      "tasks": 5,
+      "withArtifacts": 5,
+      "artifacts": 15,
+      "reward": 3500,
+      "publicArtifacts": 11,
+      "oldestArtifactDays": 204
+    },
+    {
+      "publisher": "杨丽霞",
+      "userId": 60,
+      "tasks": 15,
+      "withArtifacts": 15,
+      "artifacts": 57,
+      "reward": 3450,
+      "publicArtifacts": 4,
+      "oldestArtifactDays": 204
+    },
+    {
+      "publisher": "ytS",
+      "userId": 94,
+      "tasks": 7,
+      "withArtifacts": 7,
+      "artifacts": 9,
+      "reward": 3300,
+      "publicArtifacts": 0,
+      "oldestArtifactDays": 212
+    },
+    {
+      "publisher": "xinglulu",
+      "userId": 131,
+      "tasks": 13,
+      "withArtifacts": 13,
+      "artifacts": 29,
+      "reward": 3250,
+      "publicArtifacts": 6,
+      "oldestArtifactDays": 212
+    },
+    {
+      "publisher": "liuhan",
+      "userId": 27,
+      "tasks": 15,
+      "withArtifacts": 15,
+      "artifacts": 34,
+      "reward": 3080,
+      "publicArtifacts": 3,
+      "oldestArtifactDays": 237
+    }
+  ],
+  "zeroDelivery": {
+    "count": 567,
+    "byDomain": [
+      [
+        "其他",
+        225
+      ],
+      [
+        "数据分析",
+        151
+      ],
+      [
+        "港航",
+        47
+      ],
+      [
+        "多式联运",
+        34
+      ],
+      [
+        "公路",
+        23
+      ],
+      [
+        "物流枢纽",
+        21
+      ],
+      [
+        "航空",
+        10
+      ],
+      [
+        "口岸",
+        6
+      ]
+    ]
+  },
+  "teams": 120
+}

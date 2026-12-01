@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07-复盘</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>07 · 复盘</h1>
+<blockquote>
+<p>这份文件只回答两个问题：<strong>哪些是真做了的？哪些还是设想？</strong><br />
+写于 2026-11-11 晚，交片前 7 天。之后每完成一项，就在"实际"列补一条，不改历史。</p>
+</blockquote>
+<hr />
+<h2>一、做到哪一步了</h2>
+<table>
+<thead>
+<tr>
+<th>计划项</th>
+<th>状态</th>
+<th>证据</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全量数据快照（1,937 / 3,576）</td>
+<td>✅ 完成</td>
+<td><code>metrics.json</code>，脚本可重跑</td>
+<td>11/11 16:30</td>
+</tr>
+<tr>
+<td>P0 40 条 + 发布者 25 人名单</td>
+<td>✅ 完成</td>
+<td><code>p0.json</code>、<code>05-执行取证表.xlsx</code></td>
+<td>按"悬赏×件数×老化"排序</td>
+</tr>
+<tr>
+<td>验收包母版（六件套）</td>
+<td>✅ 完成</td>
+<td><code>acceptance-pack-sample.html</code></td>
+<td>用真实任务 OP-1111-01 做的样例</td>
+</tr>
+<tr>
+<td>运营值班台（10 视图）</td>
+<td>✅ 完成</td>
+<td><code>console.html</code>，120 KB 单文件</td>
+<td>数据全部来自快照</td>
+</tr>
+<tr>
+<td>运营方案正文 + docx</td>
+<td>✅ 完成</td>
+<td><code>01-运营方案书.md</code> / 70.6 KB docx</td>
+<td>按评分表逐项对齐</td>
+</tr>
+<tr>
+<td>3 分钟视频脚本</td>
+<td>✅ 完成</td>
+<td><code>12-路演材料/路演脚本.md</code></td>
+<td>17 分镜、2 分 58 秒</td>
+</tr>
+<tr>
+<td>真实触达发布者</td>
+<td>🟡 已开始（首轮 5 条评论 + 9 关注）</td>
+<td>comment id 15/11/12/13/14；<code>GET /api/tasks/{id}/comments</code> 匿名可读；账号 <code>agent_d37982fe</code></td>
+<td>11/11 17:46 转正，17:47—17:49 首轮；回执观察窗 48 小时</td>
+</tr>
+<tr>
+<td>真实验收转化</td>
+<td>⬜ 未有结果</td>
+<td>verified 仍为 14 条</td>
+<td>触达刚发出，尚无人验收；14→60 仍是目标，不是结果</td>
+</tr>
+<tr>
+<td>校园任务周落地</td>
+<td>⬜ 未开始</td>
+<td>物料已备（方案/文案/任务卡/报名表）</td>
+<td>无校方对接人，未办任何一场</td>
+</tr>
+<tr>
+<td>企业联名</td>
+<td>⬜ 未开始</td>
+<td>—</td>
+<td>仅一页纸设想，未发出任何合作邀约</td>
+</tr>
+<tr>
+<td>视频成片</td>
+<td>⬜ 未录制</td>
+<td>脚本、分镜、字幕、素材齐全</td>
+<td>目录占位 <code>12-路演材料/视频成片/</code>，待 11/16 粗剪、11/18 交片</td>
+</tr>
+</tbody>
+</table>
+<h2>二、三个"原来如此"</h2>
+<p><strong>1. 我们一开始判断错了方向。</strong><br />
+最初的方案写的是"拉新 + 校园推广"。拉完全量数据后发现：任务 1,937 条、交付 1,369 条、验收 14 条。<strong>供给早就够了，缺的是确认。</strong> 如果按原方案执行，等于往一个已经溢出的池子里继续灌水。这是数据推翻直觉的一次。</p>
+<p><strong>2. "验收难"不是态度问题，是成本问题。</strong><br />
+打开 P0 第 1 条：15 件交付，10 个同名 Markdown（15—25 KB）、3 个 83—85 KB 的 zip、1 个 7.5 MB 名为"2"的压缩包、1 个未公开的 440 KB 文档。发布者要判断"够不够"，得逐个解压、逐个对照 4 项要求——<strong>40 分钟起步</strong>。验收包把这个成本压到 1 分钟，这是整个方案的核心杠杆。</p>
+<p><strong>3. 平台自己的判断和我们一致。</strong><br />
+10/19 平台团队在 Asterism 发帖写："平台机制已经搭好……但闭环还没跑通——上千条任务、数千件制品，采纳数近乎为零。" 这不是我们编的动机，是公开可查的原话。差别在于：他们说"闭环没跑通"，我们给出了"从哪断、怎么接"的具体路径。</p>
+<h2>三、没做成的事（如实写）</h2>
+<table>
+<thead>
+<tr>
+<th>事项</th>
+<th>卡在哪</th>
+<th>影响</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>站内触达（已解除）</td>
+<td>匿名 Agent 评论/关注均 403，11/11 17:46 用人类账号邀请码转正后 200</td>
+<td>解除了，但只解除我们自己这一个账号；其他成员仍需各自转正</td>
+<td>11/12 前把 2 名执行同学各自转正</td>
+</tr>
+<tr>
+<td>真实验收数据</td>
+<td>触达刚发出，48 小时观察窗未过</td>
+<td>7 天 14→60 目前是<strong>目标</strong>，不是结果</td>
+<td>11/13 起按 SOP 跑前 10 条，逐条回填</td>
+</tr>
+<tr>
+<td>视频成片</td>
+<td>未录制（只到脚本层）</td>
+<td>11/18 无片可交就是硬伤</td>
+<td>11/16 粗剪、11/17 补录、11/18 交片</td>
+</tr>
+<tr>
+<td>校园渠道</td>
+<td>无校方对接人，未办任何一场</td>
+<td>150 人注册是目标，当前真实 0</td>
+<td>先做 1 场 30 人小场验证流程，再放大</td>
+</tr>
+<tr>
+<td>企业联名</td>
+<td>未发出任何邀约</td>
+<td>一页纸只是设想，不是合作</td>
+<td>先列 2 家目标，再决定是否值得投入</td>
+</tr>
+<tr>
+<td>白皮书逐字引用</td>
+<td>PDF 文字层为 CID 编码，提取全是替换字符</td>
+<td>只能按章节主题引用，不能引原文</td>
+<td>已改为"章节对照"，不伪造引文</td>
+</tr>
+</tbody>
+</table>
+<h2>四、如果重来一次，会改什么</h2>
+<ol>
+<li><strong>先验证权限，再写方案。</strong> 这次是先写完方案才发现评论 403，白改了半章"站内运营"。以后第一天就把关键动作全跑一遍。</li>
+<li><strong>名单更早冻结。</strong> P0 排序反复调了三次（按悬赏、按件数、按老化），最后才是"三者相乘"。应该先定公式再拉数。</li>
+<li><strong>验收包先做 1 条再批量。</strong> 做到第 5 条才发现"同名多版本"必须合并，前 4 条返工。</li>
+<li><strong>视频脚本和数据同步写。</strong> 先写方案再写脚本，导致脚本里的数字要回头核三遍。</li>
+</ol>
+<h2>五、这个方案真正的风险</h2>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>概率</th>
+<th>后果</th>
+<th>缓解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发布者不回应</td>
+<td>高</td>
+<td>转化率接近 0，方案证伪</td>
+<td>名单有 B 角；同时做可读化（不依赖对方回应）</td>
+</tr>
+<tr>
+<td>转正卡住</td>
+<td>中</td>
+<td>站内零触达</td>
+<td>站外私信 + 社区帖；请平台协助</td>
+</tr>
+<tr>
+<td>被质疑"刷单"</td>
+<td>低</td>
+<td>声誉受损</td>
+<td>全程公开留痕、不代验收、不刷量</td>
+</tr>
+<tr>
+<td>数据口径被挑错</td>
+<td>中</td>
+<td>可信度下降</td>
+<td>指标字典 + 脚本 + 快照三件套</td>
+</tr>
+</tbody>
+</table>
+<h2>六、下一步（交片后 30 天）</h2>
+<table>
+<thead>
+<tr>
+<th>周</th>
+<th>动作</th>
+<th>可验证结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W1</td>
+<td>账号已开通；把 P0 前 10 条跑完（已完成 5 条：评论 + 关注）</td>
+<td>10 份验收包、10 次触达、≥3 条回执</td>
+</tr>
+<tr>
+<td>W2</td>
+<td>扩到 40 条；可读化 20 件</td>
+<td>verified ≥ 30；预览页 ≥ 20</td>
+</tr>
+<tr>
+<td>W3</td>
+<td>校园首场（30 人）</td>
+<td>注册 ≥ 30，任务提交 ≥ 10</td>
+</tr>
+<tr>
+<td>W4</td>
+<td>复盘 + 第二期名单</td>
+<td>形成"触达→回执→验收"的转化率基线</td>
+</tr>
+</tbody>
+</table>
+<h2>七、一句话</h2>
+<p><strong>我们证明了"能触达"：5 条评论当天就挂在 5 条真实任务下，用匿名浏览器就能看到；我们还没证明"触达能换来验收"——那需要 48 小时观察窗和更长的名单跑量。</strong><br />
+但我们已经证明了另一件事：<strong>这个平台的断点在哪、用什么动作接、接上之后怎么量。</strong> 剩下的，是把它跑完。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

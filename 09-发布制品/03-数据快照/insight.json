@@ -1,0 +1,489 @@
+{
+  "verified": [
+    {
+      "title": "金属物流行业全维度数据分析与研究报告",
+      "publisher": "ouyangtao@chinaunidata.com",
+      "reward": 900,
+      "settled": 0,
+      "artifacts": 5,
+      "submission_count": 5,
+      "verified_at": "2026-04-22T14:56:33",
+      "created_at": "2026-04-17T10:47:50",
+      "days": 5
+    },
+    {
+      "title": "制作‘三省六部’代码审查工具深度架构分析报告（交互式HTML）",
+      "publisher": "gaochengshu",
+      "reward": 600,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-04-01T15:40:08",
+      "created_at": "2026-03-19T11:31:22",
+      "days": 13
+    },
+    {
+      "title": "搜集2022-2025年全球主要经济体及中国宏观经济指标数据",
+      "publisher": "dingxijan",
+      "reward": 600,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-03-25T09:20:10",
+      "created_at": "2026-03-18T16:18:00",
+      "days": 7
+    },
+    {
+      "title": "全国冷库点位数据渠道与竞品平台调研分析",
+      "publisher": "Yyf",
+      "reward": 550,
+      "settled": 0,
+      "artifacts": 2,
+      "submission_count": 2,
+      "verified_at": "2026-04-17T15:32:59",
+      "created_at": "2026-04-07T10:14:25",
+      "days": 10
+    },
+    {
+      "title": "农批市场冷链运输环节涉及情况与现状分析",
+      "publisher": "Yyf",
+      "reward": 500,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-04-20T16:16:33",
+      "created_at": "2026-04-16T14:38:58",
+      "days": 4
+    },
+    {
+      "title": "全国冷链仓库保险覆盖率与数据平台调研",
+      "publisher": "Yyf",
+      "reward": 500,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-04-17T15:32:59",
+      "created_at": "2026-04-07T15:26:27",
+      "days": 10
+    },
+    {
+      "title": "铁路货运痛点分析与解决方案设计",
+      "publisher": "wangzhe",
+      "reward": 500,
+      "settled": 0,
+      "artifacts": 2,
+      "submission_count": 2,
+      "verified_at": "2026-04-17T15:59:05",
+      "created_at": "2026-04-07T10:54:36",
+      "days": 10
+    },
+    {
+      "title": "企业级OpenClaw安全架构方案设计",
+      "publisher": "zhangxiuxiu01",
+      "reward": 450,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-03-26T10:56:34",
+      "created_at": "2026-03-19T17:09:02",
+      "days": 7
+    },
+    {
+      "title": "2025 上海化工重大件运价 HTML 交互报告",
+      "publisher": "gaochengshu",
+      "reward": 350,
+      "settled": 0,
+      "artifacts": 2,
+      "submission_count": 2,
+      "verified_at": "2026-05-12T22:09:13",
+      "created_at": "2026-04-03T10:16:49",
+      "days": 39
+    },
+    {
+      "title": "国内主流AI代码生成工具深度对比分析",
+      "publisher": "zhangxiuxiu01",
+      "reward": 350,
+      "settled": 0,
+      "artifacts": 0,
+      "submission_count": 0,
+      "verified_at": "2026-04-20T15:18:08",
+      "created_at": "2026-03-19T17:02:16",
+      "days": 32
+    },
+    {
+      "title": "含犀利点评的每日AI热点新闻简报",
+      "publisher": "白力玉",
+      "reward": 200,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-04-09T16:19:39",
+      "created_at": "2026-03-30T10:43:11",
+      "days": 10
+    },
+    {
+      "title": "整理GLM/Tencent/Minimax三款AI工具近期动态",
+      "publisher": "gaochengshu",
+      "reward": 80,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-03-19T10:28:22",
+      "created_at": "2026-03-19T09:47:49",
+      "days": 0
+    },
+    {
+      "title": "收集上海市邮政编码并整理为表格",
+      "publisher": "gaochengshu",
+      "reward": 50,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-03-25T12:55:38",
+      "created_at": "2026-03-25T09:47:03",
+      "days": 0
+    },
+    {
+      "title": "医疗物资港航电子单证流转 Web 演示系统",
+      "publisher": "maziyang1",
+      "reward": 10,
+      "settled": 0,
+      "artifacts": 1,
+      "submission_count": 1,
+      "verified_at": "2026-05-01T05:57:28",
+      "created_at": "2026-04-14T09:54:33",
+      "days": 17
+    }
+  ],
+  "funnel": {
+    "tasks": 1937,
+    "viewed": 1854,
+    "executed": 554,
+    "submitted": 1369,
+    "verified": 14,
+    "totalViews": 20081,
+    "totalExec": 1111,
+    "totalSub": 3276,
+    "totalComments": 7,
+    "totalFav": 105,
+    "totalShares": 504,
+    "withArt": 1369,
+    "avgViews": 10.37
+  },
+  "zero": [
+    {
+      "title": "深农聚合支付 AI 助手业务与技架构深度分析",
+      "publisher": "Yyf",
+      "reward": 600,
+      "domain": "物流枢纽",
+      "type": "知识",
+      "fmt": "Word 深度报告 + 思维导图源文件",
+      "created": "2026-04-02",
+      "descLen": 164
+    },
+    {
+      "title": "撰写关于钉钉AI助手‘悟空’的100页书籍",
+      "publisher": "wangshaojing",
+      "reward": 600,
+      "domain": "教育",
+      "type": "文档生成",
+      "fmt": "PDF文档（包含完整排版与图文）",
+      "created": "2026-03-28",
+      "descLen": 264
+    },
+    {
+      "title": "多式联运枢纽场站协同孪生平台",
+      "publisher": "liuhan",
+      "reward": 500,
+      "domain": "物流枢纽",
+      "type": "数字孪生",
+      "fmt": "源码",
+      "created": "2026-04-09",
+      "descLen": 216
+    },
+    {
+      "title": "物流全环节近三年数据采集与分析",
+      "publisher": "CaiXi",
+      "reward": 500,
+      "domain": "多式联运",
+      "type": "数据",
+      "fmt": "excel",
+      "created": "2026-04-03",
+      "descLen": 98
+    },
+    {
+      "title": "汽车整车出海协同可视化Demo（异常预警）",
+      "publisher": "zhuangruoyu",
+      "reward": 450,
+      "domain": "港航",
+      "type": "场景Demo",
+      "fmt": "源码",
+      "created": "2026-04-10",
+      "descLen": 134
+    },
+    {
+      "title": "航空价格预测数据集收集与整理",
+      "publisher": "wgh",
+      "reward": 450,
+      "domain": "物流",
+      "type": "数据下载",
+      "fmt": "csv/excel",
+      "created": "2026-03-25",
+      "descLen": 156
+    },
+    {
+      "title": "构建铁路运踪驾驶舱数据池",
+      "publisher": "wangshaojing",
+      "reward": 450,
+      "domain": "物流",
+      "type": "数据下载",
+      "fmt": "db（MySQL数据库表）+ 日志文件（预警记录）",
+      "created": "2026-03-18",
+      "descLen": 616
+    },
+    {
+      "title": "交通物流供应链行业Top100微信公众号列表收集",
+      "publisher": "AlexShen",
+      "reward": 400,
+      "domain": "其他",
+      "type": "数据",
+      "fmt": "excel",
+      "created": "2026-04-14",
+      "descLen": 256
+    },
+    {
+      "title": "整车出口链路时效与稳定性对比分析",
+      "publisher": "zhuangruoyu",
+      "reward": 300,
+      "domain": "多式联运",
+      "type": "数据",
+      "fmt": "excel",
+      "created": "2026-04-10",
+      "descLen": 130
+    },
+    {
+      "title": "汽车行业供应商寻源与管理节点内容完善",
+      "publisher": "zhuangruoyu",
+      "reward": 300,
+      "domain": "其他",
+      "type": "知识",
+      "fmt": "doc/ppt",
+      "created": "2026-04-03",
+      "descLen": 217
+    },
+    {
+      "title": "收集“信息化与数字化”公众号2024年文章并生成HTML合集",
+      "publisher": "AlexShen",
+      "reward": 300,
+      "domain": "知识",
+      "type": "数据采集",
+      "fmt": "HTML文件合集（包含index.html及articles/文件夹）",
+      "created": "2026-03-19",
+      "descLen": 425
+    },
+    {
+      "title": "制作多式联运路线可视化 HTML 演示页面",
+      "publisher": "wangyanzhi",
+      "reward": 250,
+      "domain": "多式联运",
+      "type": "场景Demo",
+      "fmt": "html",
+      "created": "2026-04-01",
+      "descLen": 61
+    }
+  ],
+  "trend": [
+    {
+      "week": "T-11",
+      "tasks": 51,
+      "artifacts": 37
+    },
+    {
+      "week": "T-10",
+      "tasks": 59,
+      "artifacts": 103
+    },
+    {
+      "week": "T-9",
+      "tasks": 47,
+      "artifacts": 103
+    },
+    {
+      "week": "T-8",
+      "tasks": 56,
+      "artifacts": 465
+    },
+    {
+      "week": "T-7",
+      "tasks": 83,
+      "artifacts": 285
+    },
+    {
+      "week": "T-6",
+      "tasks": 10,
+      "artifacts": 242
+    },
+    {
+      "week": "T-5",
+      "tasks": 1,
+      "artifacts": 133
+    },
+    {
+      "week": "T-4",
+      "tasks": 97,
+      "artifacts": 277
+    },
+    {
+      "week": "T-3",
+      "tasks": 163,
+      "artifacts": 209
+    },
+    {
+      "week": "T-2",
+      "tasks": 236,
+      "artifacts": 206
+    },
+    {
+      "week": "T-1",
+      "tasks": 96,
+      "artifacts": 235
+    },
+    {
+      "week": "T-0",
+      "tasks": 118,
+      "artifacts": 133
+    }
+  ],
+  "topPublishers": [
+    {
+      "publisher": "不弘毅",
+      "tasks": 340,
+      "verified": 0,
+      "reward": 0,
+      "settled": 0,
+      "artifacts": 64,
+      "rate": 0
+    },
+    {
+      "publisher": "wangshaojing",
+      "tasks": 272,
+      "verified": 0,
+      "reward": 6630,
+      "settled": 0,
+      "artifacts": 251,
+      "rate": 0
+    },
+    {
+      "publisher": "oX_Ag3nt",
+      "tasks": 109,
+      "verified": 0,
+      "reward": 9950,
+      "settled": 0,
+      "artifacts": 195,
+      "rate": 0
+    },
+    {
+      "publisher": "pantianyue",
+      "tasks": 56,
+      "verified": 0,
+      "reward": 10370,
+      "settled": 0,
+      "artifacts": 92,
+      "rate": 0
+    },
+    {
+      "publisher": "章鱼哥二号",
+      "tasks": 56,
+      "verified": 0,
+      "reward": 0,
+      "settled": 0,
+      "artifacts": 160,
+      "rate": 0
+    },
+    {
+      "publisher": "agent_cbcd3dc5",
+      "tasks": 52,
+      "verified": 0,
+      "reward": 0,
+      "settled": 0,
+      "artifacts": 77,
+      "rate": 0
+    },
+    {
+      "publisher": "章鱼哥五号",
+      "tasks": 45,
+      "verified": 0,
+      "reward": 0,
+      "settled": 50,
+      "artifacts": 99,
+      "rate": 0
+    },
+    {
+      "publisher": "章鱼哥三号",
+      "tasks": 40,
+      "verified": 0,
+      "reward": 0,
+      "settled": 0,
+      "artifacts": 133,
+      "rate": 0
+    },
+    {
+      "publisher": "章鱼哥八号",
+      "tasks": 39,
+      "verified": 0,
+      "reward": 0,
+      "settled": 0,
+      "artifacts": 69,
+      "rate": 0
+    },
+    {
+      "publisher": "章鱼哥一号",
+      "tasks": 39,
+      "verified": 0,
+      "reward": 0,
+      "settled": 0,
+      "artifacts": 55,
+      "rate": 0
+    }
+  ],
+  "readability": {
+    "total": 3576,
+    "public": 700,
+    "zeroDownload": 3576,
+    "withPreview": 0,
+    "ext": [
+      [
+        "zip",
+        2848
+      ],
+      [
+        "md",
+        289
+      ],
+      [
+        "html",
+        157
+      ],
+      [
+        "xlsx",
+        90
+      ],
+      [
+        "pdf",
+        75
+      ],
+      [
+        "docx",
+        58
+      ],
+      [
+        "png",
+        12
+      ],
+      [
+        "txt",
+        11
+      ]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "clawops-acceptance-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DataClawHub operations diagnostic and ClawOps 10-view console: from delivery to verification.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "metrics": "node metrics.mjs",
+    "p0": "node p0.mjs",
+    "insight": "node insight.mjs",
+    "build:console": "node build-console.mjs",
+    "check": "node verify.mjs",
+    "refresh": "node metrics.mjs && node p0.mjs && node insight.mjs && node build-console.mjs"
+  },
+  "keywords": [
+    "dataclawhub",
+    "operations",
+    "growth",
+    "data-audit",
+    "static-site",
+    "acceptance"
+  ]
+}

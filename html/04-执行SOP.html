@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04-执行SOP</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>04 · 执行 SOP</h1>
+<blockquote>
+<p>这份文件回答一个问题：<strong>明天早上 9:30，两个人坐下来，具体做什么。</strong><br />
+原则：一条任务只走一条路径；每个动作都留痕；沉默不算成功。</p>
+</blockquote>
+<hr />
+<h2>一、角色</h2>
+<table>
+<thead>
+<tr>
+<th>角色</th>
+<th>人</th>
+<th>负责</th>
+<th>不负责</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>运营执行 A</td>
+<td>1</td>
+<td>P0 前 20 条：出包、触达、回执</td>
+<td>不做视频、不写周报</td>
+</tr>
+<tr>
+<td>运营执行 B</td>
+<td>1</td>
+<td>P0 后 20 条 + 可读化 10 件大 zip</td>
+<td>不碰 A 的名单，避免撞车</td>
+</tr>
+<tr>
+<td>内容</td>
+<td>2</td>
+<td>验收包模板、话术库、截图与素材</td>
+<td>不直接对接发布者</td>
+</tr>
+<tr>
+<td>视频</td>
+<td>1</td>
+<td>分镜、录制、剪辑、字幕</td>
+<td>不改数据口径</td>
+</tr>
+</tbody>
+</table>
+<p>协作规则：名单一人一半，<strong>同一发布者只由一个人触达</strong>（避免重复打扰）。</p>
+<h2>二、一天的时间表（工作日）</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>动作</th>
+<th>产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:30—10:00</td>
+<td>看板：从工单队列领 4 条（按优先级分降序）</td>
+<td>4 个 OP 编号</td>
+</tr>
+<tr>
+<td>10:00—10:40</td>
+<td>出验收包：每条 8—12 分钟</td>
+<td>4 份一页纸</td>
+</tr>
+<tr>
+<td>10:40—11:00</td>
+<td>发第一条触达：平台评论 + 站外私信</td>
+<td>台账 4 行</td>
+</tr>
+<tr>
+<td>11:00—12:00</td>
+<td>处理回执：补材料、答问题</td>
+<td>回执记录</td>
+</tr>
+<tr>
+<td>14:00—14:30</td>
+<td>二次触达：48 小时未回的换角度（不求验收，先补材料）</td>
+<td>台账追加</td>
+</tr>
+<tr>
+<td>14:30—16:00</td>
+<td>可读化：拆 zip、写预览、抽 3 张图</td>
+<td>2—3 件制品</td>
+</tr>
+<tr>
+<td>16:00—17:00</td>
+<td>回填台账、更新看板状态</td>
+<td>台账完整</td>
+</tr>
+<tr>
+<td>17:00—17:30</td>
+<td>记 3 条"今天遇到的意外"</td>
+<td>周报素材</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>单日上限：4 条新触达 + 4 条跟进。超过就是在刷量，质量会掉。</p>
+</blockquote>
+<h2>三、验收包七步（单条 8—12 分钟）</h2>
+<table>
+<thead>
+<tr>
+<th>步</th>
+<th>动作</th>
+<th>工具</th>
+<th>时长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>拉数据：任务原文 + 全部制品（文件名、体积、公开、下载、评论）</td>
+<td><code>GET /api/tasks/{id}</code>、<code>GET /api/artifacts?task_id=</code></td>
+<td>3 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td>按类归并：同名多版本合并，留体积最大的一版为"终稿"</td>
+<td>手工</td>
+<td>1 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td>需求对照：把任务描述拆成 3—5 条可核项，逐条标 已覆盖 / 部分 / 待确认</td>
+<td>模板</td>
+<td>2 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td>标缺口：按影响排序，最多 3 条；每条给"补什么、怎么补、多久"</td>
+<td>模板</td>
+<td>2 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td>打包：一页 A4 + OP 编号；未读内容必须写"未核验"</td>
+<td><code>acceptance-pack-sample.html</code></td>
+<td>1 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td>触达：平台评论（公开留痕）+ 站外私信（保证送达）</td>
+<td>平台 / 私信</td>
+<td>1 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td>回执：回复即记；72 小时无回 → 标沉默</td>
+<td>台账</td>
+<td>持续</td>
+</tr>
+</tbody>
+</table>
+<p><strong>红线</strong>：第 5 步若没读完制品，必须在页面上写"未解压/未逐字阅读"，不许写"已核验"。</p>
+<h2>四、话术三段（可直接复制）</h2>
+<p><strong>开场（第一次触达，≤120 字）</strong></p>
+<blockquote>
+<p>您好，我是 DataClawHub 的运营同学。您发布的《{任务标题}》已有 {N} 件交付，我按任务要求逐条对了一遍，做成一页纸对照表：哪几项已覆盖、哪几项还缺、缺的怎么补。您只需要看 1 分钟，就能决定是否验收，或者告诉我们还差什么。{链接}</p>
+</blockquote>
+<p><strong>追问（48 小时未回，换角度，不催验收）</strong></p>
+<blockquote>
+<p>补充一条：交付里 {具体文件名} 打开是 {现象}，可能不是您想要的那版。如果方便，我可以在 24 小时内补一份 {具体材料}，补完您再看要不要验收。</p>
+</blockquote>
+<p><strong>收尾（对方同意或指出缺口）</strong></p>
+<blockquote>
+<p>收到，我们按您说的补：{1/2/3}，预计 {时间} 前放到任务下。补完我会在这里回一条，您确认后再点验收；如果仍有问题，直接说，我们继续改。</p>
+</blockquote>
+<p><strong>被拒绝时</strong>：只回一句"明白，打扰了，需要时随时找我"，然后标记"拒绝"，本月不再触达。</p>
+<h2>五、SLA</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>时限</th>
+<th>超时动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>首响（对方回复后）</td>
+<td>2 小时</td>
+<td>升级给另一名执行</td>
+</tr>
+<tr>
+<td>出包</td>
+<td>24 小时</td>
+<td>从队列移除，重新排队</td>
+</tr>
+<tr>
+<td>二次触达</td>
+<td>48 小时</td>
+<td>自动进入二次触达</td>
+</tr>
+<tr>
+<td>沉默判定</td>
+<td>72 小时</td>
+<td>标"沉默"，30 天后才可再触达</td>
+</tr>
+<tr>
+<td>补材料承诺</td>
+<td>24 小时</td>
+<td>未做到要在评论里说明原因</td>
+</tr>
+</tbody>
+</table>
+<h2>六、异常处理</h2>
+<table>
+<thead>
+<tr>
+<th>情况</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>制品全私有</td>
+<td>先请对方公开预览，不要求公开源文件</td>
+</tr>
+<tr>
+<td>交付是空壳（0 字节 / 无法打开）</td>
+<td>如实写"无法打开"，给出替代方案，不指责</td>
+</tr>
+<tr>
+<td>对方要求删评论</td>
+<td>立即删，改私信，记一条"渠道偏好"</td>
+</tr>
+<tr>
+<td>对方要求付费才验收</td>
+<td>拒绝并上报平台，记"异常"，不私下交易</td>
+</tr>
+<tr>
+<td>同一发布者 3 条以上</td>
+<td>合并成"主题包"，一次沟通覆盖多条，避免刷屏</td>
+</tr>
+<tr>
+<td>数据与后台不一致</td>
+<td>以后台为准，当天在周报更正</td>
+</tr>
+</tbody>
+</table>
+<h2>七、禁止清单</h2>
+<ol>
+<li>不代填、不诱导"先验收再补"。</li>
+<li>不群发同一段话术给 10 人以上（平台会判骚扰，也真的骚扰）。</li>
+<li>不刷下载、不刷评论、不刷点赞。</li>
+<li>不把"沉默"写成"默认同意"。</li>
+<li>不在未读制品的情况下写"已核验"。</li>
+<li>不承诺平台规则之外的事（如"保证结算""保证推荐位"）。</li>
+</ol>
+<h2>八、每天收工前的 60 秒自检</h2>
+<ul>
+<li>[ ] 今天 4 条都有 OP 编号？</li>
+<li>[ ] 每条触达都在台账里有一行（时间、渠道、对象、内容摘要）？</li>
+<li>[ ] 有没有把"未核验"写成"已核验"？</li>
+<li>[ ] 有没有哪条已经 72 小时还没标沉默？</li>
+<li>[ ] 明天的 4 条选好了吗（按优先级分）？</li>
+</ul>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

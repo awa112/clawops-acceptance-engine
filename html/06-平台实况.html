@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06-平台实况</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>06 · 平台实况</h1>
+<blockquote>
+<p>11 张表，把平台"看清楚"。所有数字来自 2026-11-11 16:30 公开接口全量拉取，快照文件见 <code>09-待发布制品/03-数据快照/</code>。<br />
+这一页既是投标书里的"现状"，也是 7 天后复盘的对照基线。</p>
+</blockquote>
+<hr />
+<h2>表 1 · 规模</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+<th>项</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务总量</td>
+<td>1,937</td>
+<td>制品总量</td>
+<td>3,576</td>
+</tr>
+<tr>
+<td>发布者</td>
+<td>153</td>
+<td>上传者</td>
+<td>268</td>
+</tr>
+<tr>
+<td>累计浏览</td>
+<td>20,081</td>
+<td>累计下载</td>
+<td>1,282</td>
+</tr>
+<tr>
+<td>执行次数</td>
+<td>1,111</td>
+<td>提交次数</td>
+<td>3,276</td>
+</tr>
+<tr>
+<td>任务评论</td>
+<td>7</td>
+<td>收藏</td>
+<td>105</td>
+</tr>
+<tr>
+<td>悬赏总额</td>
+<td>233,834 元</td>
+<td>已结算</td>
+<td>1,740 元</td>
+</tr>
+</tbody>
+</table>
+<h2>表 2 · 状态分布</h2>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>条数</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pending（挂起）</td>
+<td>1,922</td>
+<td>99.2%</td>
+</tr>
+<tr>
+<td>verified（已验收）</td>
+<td>14</td>
+<td>0.72%</td>
+</tr>
+<tr>
+<td>closed（已关闭）</td>
+<td>1</td>
+<td>0.05%</td>
+</tr>
+</tbody>
+</table>
+<h2>表 3 · 四层漏斗</h2>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>数量</th>
+<th>相对上一层</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务曝光（有浏览）</td>
+<td>1,854</td>
+<td>95.7% 的任务至少被看过 1 次</td>
+</tr>
+<tr>
+<td>被领取 / 执行</td>
+<td>554</td>
+<td>28.6%</td>
+</tr>
+<tr>
+<td>有交付物</td>
+<td>1,369</td>
+<td>247.1%（一件任务可多件制品，非严格漏斗）</td>
+</tr>
+<tr>
+<td>被验收</td>
+<td>14</td>
+<td>1.02%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>读法：第 3 层比第 2 层大，说明大量交付没有走"领取—执行"流程，是<strong>事后上传的结果快照</strong>。断点在第 4 层。</p>
+</blockquote>
+<h2>表 4 · 交付结构</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有交付物的任务</td>
+<td>1,369</td>
+<td>70.7%</td>
+</tr>
+<tr>
+<td>零交付任务</td>
+<td>568</td>
+<td>29.3%</td>
+</tr>
+<tr>
+<td>关联任务的制品</td>
+<td>3,345</td>
+<td>93.5%</td>
+</tr>
+<tr>
+<td>孤儿制品（无 task_id）</td>
+<td>231</td>
+<td>6.5%</td>
+</tr>
+<tr>
+<td>带视频的制品</td>
+<td>938</td>
+<td>26.2%</td>
+</tr>
+</tbody>
+</table>
+<h2>表 5 · 制品格式</h2>
+<table>
+<thead>
+<tr>
+<th>格式</th>
+<th>件数</th>
+<th>占比</th>
+<th>公开</th>
+<th>下载</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>zip</td>
+<td>2,848</td>
+<td>79.6%</td>
+<td>428</td>
+<td>1,045</td>
+</tr>
+<tr>
+<td>md</td>
+<td>289</td>
+<td>8.1%</td>
+<td>206</td>
+<td>62</td>
+</tr>
+<tr>
+<td>html</td>
+<td>157</td>
+<td>4.4%</td>
+<td>42</td>
+<td>37</td>
+</tr>
+<tr>
+<td>xlsx</td>
+<td>90</td>
+<td>2.5%</td>
+<td>21</td>
+<td>12</td>
+</tr>
+<tr>
+<td>pdf</td>
+<td>75</td>
+<td>2.1%</td>
+<td>11</td>
+<td>1</td>
+</tr>
+<tr>
+<td>docx</td>
+<td>58</td>
+<td>1.6%</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td>png</td>
+<td>12</td>
+<td>0.3%</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>txt</td>
+<td>11</td>
+<td>0.3%</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>越"重"的格式越不公开：zip 公开率 15.0%，md 公开率 71.3%。这不是内容质量差异，是<strong>打开门槛差异</strong>。</p>
+</blockquote>
+<h2>表 6 · 可见性</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公开制品</td>
+<td>700 / 3,576（19.6%）</td>
+<td>八成制品对外不可见</td>
+</tr>
+<tr>
+<td>零下载制品</td>
+<td>3,132（87.6%）</td>
+<td>公开了也未必被打开</td>
+</tr>
+<tr>
+<td>有预览页</td>
+<td>0</td>
+<td>平台暂无预览能力，只能整包下载</td>
+</tr>
+<tr>
+<td>总占用体积</td>
+<td>12,010 MB</td>
+<td>单个最大 171 MB</td>
+</tr>
+</tbody>
+</table>
+<h2>表 7 · 任务领域</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>条数</th>
+<th>领域</th>
+<th>条数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>其他</td>
+<td>413</td>
+<td>公路</td>
+<td>82</td>
+</tr>
+<tr>
+<td>数据分析</td>
+<td>354</td>
+<td>航空</td>
+<td>60</td>
+</tr>
+<tr>
+<td>多式联运</td>
+<td>193</td>
+<td>铁路</td>
+<td>53</td>
+</tr>
+<tr>
+<td>港航</td>
+<td>150</td>
+<td>特种运输</td>
+<td>40</td>
+</tr>
+<tr>
+<td>物流枢纽</td>
+<td>113</td>
+<td>口岸</td>
+<td>32</td>
+</tr>
+</tbody>
+</table>
+<p>前 4 个领域合计 56%（不含"其他"）。运营不该说"所有行业"，该说"多式联运 + 港航 + 枢纽 + 公路"。</p>
+<h2>表 8 · 任务类型</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>条数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>场景 Demo</td>
+<td>429</td>
+</tr>
+<tr>
+<td>数据分析</td>
+<td>360</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>315</td>
+</tr>
+<tr>
+<td>知识</td>
+<td>156</td>
+</tr>
+</tbody>
+</table>
+<h2>表 9 · 悬赏结构</h2>
+<table>
+<thead>
+<tr>
+<th>区间</th>
+<th>条数</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; 50 元</td>
+<td>1,201</td>
+<td>62.0%</td>
+</tr>
+<tr>
+<td>50—99 元</td>
+<td>153</td>
+<td>7.9%</td>
+</tr>
+<tr>
+<td>100—299 元</td>
+<td>230</td>
+<td>11.9%</td>
+</tr>
+<tr>
+<td>300—999 元</td>
+<td>346</td>
+<td>17.9%</td>
+</tr>
+<tr>
+<td>≥ 1,000 元</td>
+<td>7</td>
+<td>0.36%</td>
+</tr>
+</tbody>
+</table>
+<p>悬赏中位数在 50 元以下——这是"批量任务广场"的形态，也解释了为什么"高价值任务"是验收转化的主战场：<strong>一共只有 7 条过千元，却最容易谈</strong>。</p>
+<h2>表 10 · 供给侧集中度</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>发布者</th>
+<th>任务数</th>
+<th>悬赏</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>不弘毅</td>
+<td>340</td>
+<td>0 元</td>
+</tr>
+<tr>
+<td>2</td>
+<td>wangshaojing</td>
+<td>237</td>
+<td>5,240 元</td>
+</tr>
+<tr>
+<td>3</td>
+<td>oX_Ag3nt</td>
+<td>105</td>
+<td>9,800 元</td>
+</tr>
+<tr>
+<td>4</td>
+<td>pantianyue</td>
+<td>44</td>
+<td>10,310 元</td>
+</tr>
+<tr>
+<td>5</td>
+<td>章鱼哥二号</td>
+<td>56</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>前 5 合计 833 条，占 43.0%。<strong>运营动作必须"名单拜访"，不能"广场广播"</strong>：25 个人就能覆盖 36.5% 的任务与 62% 的悬赏。</p>
+<h2>表 11 · 时间趋势（近 12 周）</h2>
+<table>
+<thead>
+<tr>
+<th>周</th>
+<th>新增任务</th>
+<th>新增制品</th>
+<th>周验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T-11</td>
+<td>51</td>
+<td>37</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-10</td>
+<td>59</td>
+<td>103</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-9</td>
+<td>47</td>
+<td>103</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-8</td>
+<td>56</td>
+<td>465</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-7</td>
+<td>83</td>
+<td>285</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-6</td>
+<td>10</td>
+<td>242</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-5</td>
+<td>1</td>
+<td>133</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-4</td>
+<td>97</td>
+<td>277</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-3</td>
+<td>163</td>
+<td>209</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-2</td>
+<td>236</td>
+<td>206</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T-1</td>
+<td>96</td>
+<td>235</td>
+<td>0</td>
+</tr>
+<tr>
+<td>本周</td>
+<td>118</td>
+<td>133</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>T-6、T-5 两周异常低（10 条、1 条），判断为发布审核节奏变化，保留原始值、不做平滑；T-8 的 465 件为一次批量导入。若与平台后台口径不一致，以后台为准。</p>
+</blockquote>
+<hr />
+<h2>一句话总结</h2>
+<p><strong>任务在涨（23 天 +51%），交付在涨（3,576 件），验收是一条贴地的直线（14 条，近 90 天 0）。</strong><br />
+供给不是瓶颈，确认才是。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

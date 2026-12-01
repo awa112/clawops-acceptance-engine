@@ -1,0 +1,46 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Syntax check
+        run: |
+          node --check metrics.mjs
+          node --check p0.mjs
+          node --check insight.mjs
+          node --check build-console.mjs
+          node --check verify.mjs
+
+      - name: Validate snapshot consistency
+        run: npm run check
+
+      - name: Validate JSON snapshots
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('09-发布制品/03-数据快照/metrics.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('09-发布制品/03-数据快照/p0.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('09-发布制品/03-数据快照/insight.json','utf8'))"
+
+      - name: Required files
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f "09-发布制品/01-运营值班台/console.html"
+          test -f "09-发布制品/02-验收包母版/验收包样例.html"
+
+      - name: No cache or personal registration sheet
+        run: |
+          test ! -d .cache
+          test ! -f "13-报名与提交核对表.xlsx"

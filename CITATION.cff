@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "如果这个项目对你的研究或运营实践有帮助，请按以下信息引用。"
+title: "ClawOps: 把“验收”做成增长引擎"
+abstract: >-
+  基于 DataClawHub 公开数据的平台运营诊断项目。通过全量任务与制品快照，
+  识别“有交付、低验收”的闭环断点，并提供 10 视图运营值班台、40 条 P0 名单、
+  验收包母版与可复现的数据口径。
+authors:
+  - name: "Dream Team, Beijing Wuzi University"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - DataClawHub
+  - platform operations
+  - growth
+  - acceptance
+  - data audit
+  - static dashboard

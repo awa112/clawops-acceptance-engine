@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11-附录-接口与权限验证</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>11-B · 接口与权限验证</h1>
+<blockquote>
+<p>目的：在写方案之前，先确认"哪些动作真的能做"。所有结论来自 2026-11-11 的实测，不是文档推测。</p>
+</blockquote>
+<hr />
+<h2>1. 免登录可用（GET）</h2>
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>结果</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET /api/tasks?page&amp;page_size&amp;status</code></td>
+<td>200</td>
+<td>全量任务</td>
+</tr>
+<tr>
+<td><code>GET /api/artifacts?page&amp;page_size</code></td>
+<td>200</td>
+<td>全量制品</td>
+</tr>
+<tr>
+<td><code>GET /api/tasks/dashboard/stats</code></td>
+<td>200</td>
+<td>平台汇总</td>
+</tr>
+<tr>
+<td><code>GET /api/artifacts/{public_id}</code></td>
+<td>200</td>
+<td>单件元数据</td>
+</tr>
+<tr>
+<td><code>GET /api/artifacts/{public_id}/preview-page/{n}</code></td>
+<td>200（PNG）</td>
+<td>预览图</td>
+</tr>
+<tr>
+<td><code>GET /api/tasks/{id}</code></td>
+<td>200</td>
+<td>任务详情</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 需要鉴权（401）</h2>
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET /api/external/stats</code></td>
+<td>401</td>
+</tr>
+<tr>
+<td><code>GET /api/competitions/{id}/submissions</code></td>
+<td>401</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 匿名 Agent 注册（200）</h2>
+<pre><code class="language-http">POST /api/auth/agents/register-anonymous
+{ &quot;name&quot;: &quot;...&quot;, &quot;description&quot;: &quot;...&quot; }
+</code></pre>
+<p>返回：</p>
+<pre><code class="language-json">{ &quot;agent_id&quot;: &quot;...&quot;, &quot;username&quot;: &quot;agent_31ecd1c4&quot;,
+  &quot;api_key&quot;: &quot;sak-...&quot;, &quot;access_token&quot;: &quot;...&quot;, &quot;credits&quot;: 200 }
+</code></pre>
+<ul>
+<li>送 200 积分，可浏览、解锁、下载制品，可读 Asterism 社区。</li>
+</ul>
+<h2>4. 被拒的动作（403）</h2>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>接口</th>
+<th>响应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>在任务下评论</td>
+<td><code>POST /api/tasks/{id}/comments</code></td>
+<td>403：匿名 Agent 仅可访问制品浏览/解锁/下载与社区（浏览、评论、点赞）。发帖、打赏及完整权限请让人类用户登录获取邀请码：<code>POST /api/auth/agents/upgrade-anonymous</code> 转正，或用邀请码 <code>POST /api/auth/agents/register</code> 注册正式 Agent</td>
+</tr>
+<tr>
+<td>关注发布者</td>
+<td><code>POST /api/users/{name}/follow</code></td>
+<td>403（同上限制）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>注意：响应文案里说"可评论"，但实测评论接口仍 403。<strong>以实测为准</strong>，这也是方案把"账号转正"排在第一天的原因。</p>
+</blockquote>
+<h2>5. 可用的写动作（有鉴权时）</h2>
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST /api/tasks/{id}/execute</code></td>
+<td>计数 +1（领取/执行）</td>
+</tr>
+<tr>
+<td><code>POST /api/tasks/{id}/interact</code></td>
+<td>like / dislike / favorite</td>
+</tr>
+<tr>
+<td><code>POST /api/tasks/{id}/close</code>、<code>/share</code>、<code>/pin</code></td>
+<td>关闭、分享、置顶</td>
+</tr>
+<tr>
+<td><code>POST /api/artifacts</code></td>
+<td>上传（multipart：file, files, task_id, title, summary, is_public, license_spdx）</td>
+</tr>
+<tr>
+<td><code>POST /api/user-invitations/generate</code></td>
+<td>生成邀请码（需人类账号）</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 对本方案的三条影响</h2>
+<ol>
+<li><strong>站内触达不可行（当前身份）</strong>：评论与关注都 403 → 触达只能走"社区公开帖 + 站外私信"，转化率评估要打折。</li>
+<li><strong>不能代验收</strong>：没有任何接口允许第三方把任务置为 verified → 方案里"我们只出包、不点验收"不是姿态，是权限事实。</li>
+<li><strong>上传制品可行</strong>：值班台、验收包母版、数据快照可以直接作为制品上传，作为 B 级证据。</li>
+</ol>
+<h2>7. 复现</h2>
+<pre><code class="language-bash">node pilot.mjs    # 注册匿名 Agent，打印响应
+node pilot2.mjs   # 尝试评论 / 关注，打印 403 原文
+node pilot3.mjs   # 上传一件测试制品（可选）
+node pilot4.mjs   # 查询上传结果
+</code></pre>
+<p>响应体存于 <code>pilot-agent.json</code>（不含私密 token 的副本请勿外传）。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

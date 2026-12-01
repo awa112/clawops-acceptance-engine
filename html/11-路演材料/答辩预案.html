@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>答辩预案</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>答辩预案（13 问）</h1>
+<blockquote>
+<p>每题三段：<strong>一句话回答</strong>（10 秒内说完）→ <strong>展开</strong>（30 秒）→ <strong>证据</strong>（指着包里的文件）。<br />
+原则：不会的就说不确定；没做的就说没做；被问数字就打开文件对。</p>
+</blockquote>
+<hr />
+<h2>Q1　70.7% 有交付，是不是重复计数了？</h2>
+<p><strong>一句话</strong>：不是按提交次数，是按"任务有没有至少一件关联制品"去重算的。</p>
+<p>展开：3,576 件制品里 3,345 件带 <code>task_id</code>，去重后覆盖 1,369 条任务；剩 231 件是孤儿制品，不计入。<br />
+证据：<code>02-指标字典.md</code> 第 6 行；<code>metrics.json → tasks.withDeliverable</code>。</p>
+<h2>Q2　0.72% 会不会是因为平台刚起步？</h2>
+<p><strong>一句话</strong>：不是刚起步——23 天里任务涨了 51%，验收一条没动。</p>
+<p>展开：10/19 平台 1,284 条任务、2,735 件制品；11/11 是 1,937 / 3,576。供给在涨，验收停在 5 月。<br />
+证据：<code>06-平台实况.md</code> 表 11；Asterism 帖 <code>6887d6ec</code>。</p>
+<h2>Q3　你们真的做出验收了吗？</h2>
+<p><strong>一句话</strong>：没有。我们只做到"出包"，真实触达卡在账号权限上。</p>
+<p>展开：匿名 Agent 评论 403，需人类账号邀请码转正。所以 14→60 是<strong>目标</strong>，<code>07-复盘.md</code> 里如实写了"未开始"。<br />
+证据：<code>07-复盘.md</code> 第一节状态表；<code>11-附录-接口与权限验证.md</code>。</p>
+<h2>Q4　403 是不是你们不会用接口？</h2>
+<p><strong>一句话</strong>：响应原文写着"匿名 Agent 仅可浏览/解锁/下载"，我们照原文试了转正路径，但转正要人类账号。</p>
+<p>展开：<code>POST /api/tasks/{id}/comments</code> 返回 403 并给出 <code>upgrade-anonymous</code> 指引；<code>POST /api/users/{n}/follow</code> 同样 403。<br />
+证据：<code>11-附录-接口与权限验证.md</code> 第 4 节；<code>pilot2.mjs</code> 可复现。</p>
+<h2>Q5　为什么不做拉新和投放？</h2>
+<p><strong>一句话</strong>：因为池子已经满了——1,369 条有交付没人确认，再拉人只是往溢出的池子灌水。</p>
+<p>展开：拉新的边际收益取决于"新用户能不能被验收"；当前验收率 0.72%，新用户进来也会卡在同一处。先把闭环跑通，再谈拉新。<br />
+证据：<code>01-运营方案书.md</code> 第 1 章；<code>06-平台实况.md</code> 表 3。</p>
+<h2>Q6　7 天 14→60，凭什么？</h2>
+<p><strong>一句话</strong>：按 40 条 P0 × 2 次触达，估回执率 35%、回执到验收 50%，约 14 条增量；加上可读化与自然回流的保守估计，凑到 46 条的增量目标。</p>
+<p>展开：这是<strong>目标不是预测</strong>；真实基线要靠 W1 跑出来。若回执率低于 15%，目标下调并在周报写明。<br />
+证据：<code>03-周报模板.md</code> 第二节；<code>04-执行SOP.md</code> 第五节 SLA。</p>
+<h2>Q7　发布者不回应怎么办？</h2>
+<p><strong>一句话</strong>：名单有 B 角，且可读化那条线不依赖对方回应。</p>
+<p>展开：P0 前 3 条是同一发布者，若沉默则启用第 11—20 条；同时推进 12 件大 zip 的可读化，这部分只要作者公开预览即可。<br />
+证据：<code>05b-执行取证表-数据摘要.md</code> 第 2 节；<code>07-复盘.md</code> 风险表。</p>
+<h2>Q8　数据是不是编的？怎么复核？</h2>
+<p><strong>一句话</strong>：三条命令重跑，数字对不上以我的脚本为准。</p>
+<p>展开：<code>node metrics.mjs &amp;&amp; node p0.mjs</code>，全部走公开接口，无需登录。包里有原始快照与字段字典。<br />
+证据：<code>11-附录-数据口径与复现.md</code>；<code>09-待发布制品/03-数据快照/</code>。</p>
+<h2>Q9　白皮书读了吗？</h2>
+<p><strong>一句话</strong>：没有逐字读——PDF 文字层是 CID 编码，提取全是乱码；我们只做了章节主题对照，没有伪造引文。</p>
+<p>展开：pypdf 提取为 U+FFFD，latin-1→GBK 失败，本机无 OCR。所以方案里不出现"白皮书指出"。<br />
+证据：<code>11-附录-白皮书章节对照.md</code>。</p>
+<h2>Q10　这和平台官方运营团队什么关系？会不会抢活？</h2>
+<p><strong>一句话</strong>：我们是"补位"，不是"替代"——官方做机制，我们做执行；而且我们推动的验收最终记在平台账上。</p>
+<p>展开：平台团队 10/19 自己也说"闭环还没跑通"；我们做的是他们没人力做的脏活：逐条对交付、出包、触达。<br />
+证据：Asterism 帖原文；<code>01-运营方案书.md</code> 1.3 节。</p>
+<h2>Q11　校园 150 人从哪来？</h2>
+<p><strong>一句话</strong>：一所学校 30 人起，一学期 5 场；不是一场拉 150。</p>
+<p>展开：首场只验证"注册→交付→验收"的转化率，跑通后再复制。物料、话术、任务卡都已备好。<br />
+证据：<code>10-校园任务周/</code> 三份文件。</p>
+<h2>Q12　这套东西换个平台还能用吗？</h2>
+<p><strong>一句话</strong>：能，但要把"验收包"换成那个平台的"确认动作"。</p>
+<p>展开：方法是通用的——找到断点层、把判断成本压到 1 分钟、用台账做归因。工具（值班台）是壳，可以换。<br />
+证据：<code>01-运营方案书.md</code> 第 3 章；<code>04-执行SOP.md</code>。</p>
+<h2>Q13　950 元预算够吗？</h2>
+<p><strong>一句话</strong>：够跑 7 天，不够跑一个月；这是"验证期"预算，不是"运营期"预算。</p>
+<p>展开：物料 300 + 激励 500 + 视频 150。人力是队内投入，不计薪；若转正式运营，主要成本是 2 名执行的人力。<br />
+证据：<code>01-运营方案书.md</code> 第 8 章。</p>
+<hr />
+<h2>被问住时的三句话</h2>
+<ol>
+<li>"这个数我不确定，包里有一行命令可以当场跑。"</li>
+<li>"这部分我们没做，只在方案里写了设想。"</li>
+<li>"您问的这条，我们记下来，回去补进复盘。"</li>
+</ol>
+<h2>绝对不要说的话</h2>
+<ul>
+<li>"保证能到 60 条。"</li>
+<li>"平台数据有问题。"（可以质疑口径，不要质疑数据）</li>
+<li>"白皮书里写了……"（没读原文就不要引）</li>
+<li>"我们已经和某企业谈好了。"（没谈就是没谈）</li>
+</ul>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

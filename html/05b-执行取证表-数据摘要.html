@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05b-执行取证表-数据摘要</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>05b · 执行取证表 · 数据摘要</h1>
+<blockquote>
+<p>配套文件：<code>05-执行取证表.xlsx</code>（6 张 sheet）。本页解释表里的数字从哪来、怎么核。<br />
+生成脚本：<code>p0.mjs</code> → <code>p0.json</code>；xlsx 由 <code>build_pkg.py</code> 写入。</p>
+</blockquote>
+<hr />
+<h2>Sheet「P0名单-40条」</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>条数</td>
+<td>40</td>
+<td>待交付 + 已有交付 + 悬赏 ≥ 100 元，按优先级分取前 40</td>
+</tr>
+<tr>
+<td>悬赏合计</td>
+<td>36,250 元</td>
+<td><code>sum(reward)</code></td>
+</tr>
+<tr>
+<td>占未结算悬赏</td>
+<td>15.6%</td>
+<td>36,250 ÷ 232,094</td>
+</tr>
+<tr>
+<td>占任务总量</td>
+<td>2.1%</td>
+<td>40 ÷ 1,937</td>
+</tr>
+<tr>
+<td>交付件数合计</td>
+<td>153 件</td>
+<td><code>sum(artifactCount)</code></td>
+</tr>
+<tr>
+<td>其中公开</td>
+<td>63 件</td>
+<td><code>sum(publicCount)</code></td>
+</tr>
+<tr>
+<td>平均老化</td>
+<td>109 天</td>
+<td>任务创建至今的均值</td>
+</tr>
+<tr>
+<td>最老 / 最新</td>
+<td>237 天 / 13 天</td>
+<td><code>min</code> / <code>max</code></td>
+</tr>
+<tr>
+<td>零公开交付</td>
+<td>19 条</td>
+<td><code>publicCount == 0</code>，需先请对方公开</td>
+</tr>
+<tr>
+<td>交付 ≥5 件</td>
+<td>10 条</td>
+<td>验收成本最高的一批</td>
+</tr>
+<tr>
+<td>悬赏 ≥1,000 元</td>
+<td>7 条</td>
+<td>与"≥1000 元任务共 7 条"吻合</td>
+</tr>
+</tbody>
+</table>
+<p><strong>优先级分</strong> = <code>reward × artifactCount × latestAge ÷ 1000</code>（取整）。分数只看"钱多、件多、挂得久"，不预测能否验收成功。</p>
+<h2>Sheet「发布者-25人」</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人数</td>
+<td>25</td>
+<td>按悬赏总额降序，去重后取 25</td>
+</tr>
+<tr>
+<td>覆盖任务</td>
+<td>707 条</td>
+<td>占全量 36.5%</td>
+</tr>
+<tr>
+<td>覆盖悬赏</td>
+<td>145,119 元</td>
+<td>占悬赏总额 62.1%</td>
+</tr>
+<tr>
+<td>覆盖制品</td>
+<td>1,297 件</td>
+<td>占全量 36.3%</td>
+</tr>
+<tr>
+<td>有过验收记录</td>
+<td>8 人</td>
+<td>14 条 verified 的发布者去重</td>
+</tr>
+<tr>
+<td>头部三人</td>
+<td>AlexShen 15,139 / pantianyue 10,310 / oX_Ag3nt 9,800</td>
+<td>元</td>
+</tr>
+</tbody>
+</table>
+<p><strong>名单分成三群</strong>：<br />
+- A 群 高悬赏低验收（12 人）——优先拜访，一人一案。<br />
+- B 群 高频低额（8 人）——合并主题包，一次谈一批。<br />
+- C 群 零悬赏流量型（5 人）——只做"可读化"曝光，不换验收。</p>
+<h2>Sheet「触达记录」（11/11 首轮 14 行已填）</h2>
+<p>字段：包编号 · 日期 · 渠道 · 对象 · 关联任务ID · 话术版本 · 是否回执 · 回执时间 · 结果 · 证据 · 操作人。</p>
+<p>已填 14 行，全部是 2026-11-11 17:46—17:49 真实发送的：</p>
+<table>
+<thead>
+<tr>
+<th>渠道</th>
+<th>条数</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>站内评论</td>
+<td>5</td>
+<td>comment id 15 / 11 / 12 / 13 / 14，<code>GET /api/tasks/{id}/comments</code> 匿名可读</td>
+</tr>
+<tr>
+<td>站内关注</td>
+<td>9</td>
+<td><code>POST /api/users/{name}/follow</code> → <code>{"following":true}</code></td>
+</tr>
+</tbody>
+</table>
+<p>其余行留空，<strong>空白是有意的</strong>：这张表只能由真实触达填写，不接受"预填"。</p>
+<h2>Sheet「周指标」</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>W0 基线（11/11 16:30）</th>
+<th>W1 首轮（11/11 17:49）</th>
+<th>7 天目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>verified 任务数</td>
+<td>14</td>
+<td>14</td>
+<td>60</td>
+</tr>
+<tr>
+<td>任务评论（平台合计）</td>
+<td>7</td>
+<td>9（我方 5 条）</td>
+<td>100</td>
+</tr>
+<tr>
+<td>触达数（评论+关注）</td>
+<td>0</td>
+<td>14</td>
+<td>60</td>
+</tr>
+<tr>
+<td>回包数</td>
+<td>0</td>
+<td>0</td>
+<td>≥15</td>
+</tr>
+<tr>
+<td>验收包产出</td>
+<td>0</td>
+<td>1（OP-1111-01）</td>
+<td>40</td>
+</tr>
+<tr>
+<td>可读化制品</td>
+<td>0</td>
+<td>0</td>
+<td>30</td>
+</tr>
+</tbody>
+</table>
+<h2>Sheet「零交付-567条」</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>条数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>其他</td>
+<td>225</td>
+</tr>
+<tr>
+<td>数据分析</td>
+<td>151</td>
+</tr>
+<tr>
+<td>港航</td>
+<td>47</td>
+</tr>
+<tr>
+<td>多式联运</td>
+<td>34</td>
+</tr>
+<tr>
+<td>公路</td>
+<td>23</td>
+</tr>
+<tr>
+<td>物流枢纽</td>
+<td>21</td>
+</tr>
+<tr>
+<td>航空</td>
+<td>10</td>
+</tr>
+<tr>
+<td>口岸</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>口径：<code>status=pending</code> 且无关联制品。另有 1 条 closed，故"零交付"总数在别处写 568（1,937 − 1,369）。<br />
+这 567 条<strong>不在本方案的攻坚范围</strong>：它们的悬赏池很小（合计 6,820 元），且没有交付可验收。它们适合"校园任务周"去接。</p>
+</blockquote>
+<h2>Sheet「说明」</h2>
+<p>字段释义、OP 编号规则、证据分级、禁止事项。与 <code>04-执行SOP.md</code> 对齐。</p>
+<hr />
+<h2>复核路径</h2>
+<pre><code class="language-bash">node p0.mjs          # 生成 p0.json（本页所有数字的来源）
+py -3 build_pkg.py   # 重新写入 05-执行取证表.xlsx
+</code></pre>
+<p>任何一个数字对不上：以 <code>p0.json</code> 为准，并在 <code>03-周报模板.md</code> 更正记录。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

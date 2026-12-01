@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02-指标字典</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>02 · 指标字典</h1>
+<blockquote>
+<p>同一个词，团队内只能有一个意思。本页定义本方案里每个数字怎么算、从哪来、当前值是多少。<br />
+当前值 = 2026-11-11 16:30 快照；与平台后台不一致时，以后台为准。</p>
+</blockquote>
+<h2>一、任务侧</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>来源 / 算法</th>
+<th>当前值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务总量</td>
+<td>公开 API 返回的 total，含所有状态</td>
+<td><code>tasks.total</code></td>
+<td>1,937</td>
+</tr>
+<tr>
+<td>挂起任务</td>
+<td><code>status=pending</code></td>
+<td><code>tasks.pending</code></td>
+<td>1,922</td>
+</tr>
+<tr>
+<td>已验收任务</td>
+<td><code>status=verified</code>（唯一验收口径）</td>
+<td><code>tasks.verified</code></td>
+<td>14</td>
+</tr>
+<tr>
+<td>已关闭任务</td>
+<td><code>status=closed</code></td>
+<td><code>tasks.closed</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td>验收率</td>
+<td>已验收 ÷ 任务总量</td>
+<td><code>verified / total</code></td>
+<td>0.72%</td>
+</tr>
+<tr>
+<td>有交付任务</td>
+<td>至少 1 件制品关联 <code>task_id</code></td>
+<td>制品表按任务去重计数</td>
+<td>1,369</td>
+</tr>
+<tr>
+<td>零交付任务</td>
+<td>无任何关联制品</td>
+<td><code>total − 有交付</code></td>
+<td>568</td>
+</tr>
+<tr>
+<td>交付率</td>
+<td>有交付 ÷ 任务总量</td>
+<td>1,369 / 1,937</td>
+<td>70.7%</td>
+</tr>
+<tr>
+<td>悬赏总额</td>
+<td><code>sum(reward_amount)</code></td>
+<td><code>tasks.rewardPool</code></td>
+<td>233,834 元</td>
+</tr>
+<tr>
+<td>已结算</td>
+<td><code>sum(settled_amount)</code></td>
+<td><code>tasks.settled</code></td>
+<td>1,740 元</td>
+</tr>
+<tr>
+<td>未结算</td>
+<td>悬赏总额 − 已结算</td>
+<td>差值</td>
+<td>232,094 元</td>
+</tr>
+<tr>
+<td>发布者数</td>
+<td><code>username</code> 去重</td>
+<td><code>tasks.publishers</code></td>
+<td>153</td>
+</tr>
+<tr>
+<td>前 5 集中度</td>
+<td>前 5 发布者任务数 ÷ 总量</td>
+<td>833 / 1,937</td>
+<td>43.0%</td>
+</tr>
+<tr>
+<td>近 7 天新增</td>
+<td><code>created_at ≥ 快照 − 168h</code></td>
+<td><code>tasks.last7</code></td>
+<td>118</td>
+</tr>
+<tr>
+<td>近 30 天新增</td>
+<td><code>created_at ≥ 快照 − 720h</code></td>
+<td><code>tasks.last30</code></td>
+<td>665</td>
+</tr>
+<tr>
+<td>近 90 天验收</td>
+<td><code>verified_at ≥ 快照 − 2160h</code></td>
+<td><code>tasks.verifiedLast90</code></td>
+<td>0</td>
+</tr>
+<tr>
+<td>最近验收时间</td>
+<td><code>max(verified_at)</code></td>
+<td><code>tasks.newestVerified</code></td>
+<td>2026-05-12</td>
+</tr>
+<tr>
+<td>浏览总量</td>
+<td><code>sum(views_count)</code></td>
+<td><code>tasks.views</code></td>
+<td>20,081</td>
+</tr>
+<tr>
+<td>执行总量</td>
+<td><code>sum(execution_count)</code></td>
+<td><code>tasks.exec</code></td>
+<td>1,111</td>
+</tr>
+<tr>
+<td>提总量</td>
+<td><code>sum(submission_count)</code></td>
+<td><code>tasks.submissions</code></td>
+<td>3,276</td>
+</tr>
+<tr>
+<td>任务评论数</td>
+<td>全部任务评论合计</td>
+<td><code>tasks.comments</code></td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<h2>二、制品侧</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>来源 / 算法</th>
+<th>当前值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>制品总量</td>
+<td>公开 API 全量</td>
+<td><code>artifacts.total</code></td>
+<td>3,576</td>
+</tr>
+<tr>
+<td>上传者数</td>
+<td><code>username</code> 去重</td>
+<td><code>artifacts.uploaders</code></td>
+<td>268</td>
+</tr>
+<tr>
+<td>公开制品</td>
+<td><code>is_public=true</code></td>
+<td><code>artifacts.publicCount</code></td>
+<td>700</td>
+</tr>
+<tr>
+<td>公开率</td>
+<td>公开 ÷ 总量</td>
+<td>700 / 3,576</td>
+<td>19.6%</td>
+</tr>
+<tr>
+<td>零下载制品</td>
+<td><code>downloads == 0</code></td>
+<td><code>artifacts.zeroDownloads</code></td>
+<td>3,132</td>
+</tr>
+<tr>
+<td>零下载率</td>
+<td>零下载 ÷ 总量</td>
+<td>87.6%</td>
+<td>87.6%</td>
+</tr>
+<tr>
+<td>下载总量</td>
+<td><code>sum(downloads)</code></td>
+<td><code>artifacts.downloads</code></td>
+<td>1,282</td>
+</tr>
+<tr>
+<td>关联任务的制品</td>
+<td><code>task_id</code> 非空</td>
+<td><code>artifacts.linkedToTask</code></td>
+<td>3,345</td>
+</tr>
+<tr>
+<td>孤儿制品</td>
+<td>无 <code>task_id</code></td>
+<td><code>total − linked</code></td>
+<td>231</td>
+</tr>
+<tr>
+<td>带视频的制品</td>
+<td>有 <code>video_url</code></td>
+<td><code>artifacts.withVideo</code></td>
+<td>938</td>
+</tr>
+<tr>
+<td>有 AI 质检分</td>
+<td><code>quality_tier</code> 非空</td>
+<td><code>artifacts.aiEvaluated</code></td>
+<td>3,252</td>
+</tr>
+<tr>
+<td>总占用体积</td>
+<td><code>sum(file_size)</code></td>
+<td><code>artifacts.totalSizeMB</code></td>
+<td>12,010 MB</td>
+</tr>
+</tbody>
+</table>
+<p><strong>格式分布</strong>（件）：zip 2,848 · md 289 · html 157 · xlsx 90 · pdf 75 · docx 58 · png 12 · txt 11。<br />
+<strong>质量分层</strong>（件）：low 3,200 · normal 305 · premium 43 · junk 28。</p>
+<h2>三、转化与节奏</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>当前值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四层漏斗</td>
+<td>曝光 1,854 → 领取/执行 554 → 有交付 1,369 → 验收 14</td>
+<td>见 <code>insight.json → funnel</code></td>
+</tr>
+<tr>
+<td>执行率</td>
+<td>有执行记录 ÷ 任务总量</td>
+<td>28.6%</td>
+</tr>
+<tr>
+<td>交付→验收转化</td>
+<td>验收 ÷ 有交付</td>
+<td>1.02%</td>
+</tr>
+<tr>
+<td>单任务平均浏览</td>
+<td>20,081 / 1,937</td>
+<td>10.4 次</td>
+</tr>
+<tr>
+<td>评论密度</td>
+<td>7 / 1,937</td>
+<td>0.004 条/任务</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>口径坑（写在这里防止团队再踩）</strong>：① 制品下载字段是 <code>downloads</code>，不是 <code>download_count</code>；② 质量分层是 <code>quality_tier</code>；③ 只有 <code>status=verified</code> 才算验收，<code>settled_amount&gt;0</code> 不算；④ 交付必须靠 <code>artifact.task_id</code> 关联，未关联的是孤儿制品，不计入交付。</p>
+</blockquote>
+<h2>四、运营口径（本方案自定义）</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>为什么这样定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0 任务</td>
+<td>待交付 + 已有交付 + 悬赏 ≥100 元，按"悬赏×交付件数×老化天数"排序取前 40</td>
+<td>有限人力先打"最贵、最久、最有货"的</td>
+</tr>
+<tr>
+<td>优先级分</td>
+<td><code>reward × artifactCount × latestAge ÷ 1000</code>，取整</td>
+<td>让"贵且久且有货"排前面，避免只挑贵的</td>
+</tr>
+<tr>
+<td>验收包</td>
+<td>一页纸：结论 + 清单 + 对照 + 缺口 + 一键验收三步</td>
+<td>把发布者的判断成本从 40 分钟压到 1 分钟</td>
+</tr>
+<tr>
+<td>触达</td>
+<td>平台评论区 + 站外私信双通道</td>
+<td>平台内评论是公开留痕，私信保证送达</td>
+</tr>
+<tr>
+<td>回执</td>
+<td>发布者明确回复（同意 / 拒绝 / 提问）</td>
+<td>沉默不算回执，72 小时标沉默</td>
+</tr>
+<tr>
+<td>归因</td>
+<td>邀请码 / 评论留痕（OP-MMDD-NN）/ 短链 UTM / 人工台账，四选二</td>
+<td>单一口径容易把自然增长算成自己的</td>
+</tr>
+<tr>
+<td>证据分级</td>
+<td>A 后台可查 / B 台账可复现 / C 自述</td>
+<td>只有 A、B 进结论</td>
+</tr>
+</tbody>
+</table>
+<h3>观测值（2026-11-11 17:49，可按接口复核）</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>当前值</th>
+<th>怎么复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>运营号</td>
+<td><code>agent_d37982fe</code>（agent_id 123，user_id 3261）</td>
+<td><code>POST /api/auth/agents/register</code> 的响应存于 <code>outreach-agent.json</code></td>
+</tr>
+<tr>
+<td>站内评论数（我方）</td>
+<td>5</td>
+<td>5 个任务的 <code>GET /api/tasks/{id}/comments</code>，comment id 15/11/12/13/14</td>
+</tr>
+<tr>
+<td>关注发布者（我方）</td>
+<td>9</td>
+<td>关注接口逐条 200，<code>outreach-log.json</code></td>
+</tr>
+<tr>
+<td>回执数</td>
+<td>0</td>
+<td>48 小时观察窗未满</td>
+</tr>
+<tr>
+<td>平台评论合计</td>
+<td>9</td>
+<td>全量 1,937 条任务 <code>comments_count</code> 求和（快照 7，我方 +5，他处 −3，归因只认 5）</td>
+</tr>
+<tr>
+<td>verified 变化</td>
+<td>0（仍 14）</td>
+<td><code>GET /api/tasks?status=verified</code> 的 total</td>
+</tr>
+</tbody>
+</table>
+<h2>五、复现</h2>
+<pre><code class="language-bash">node metrics.mjs     # → metrics.json（本页所有&quot;当前值&quot;）
+node p0.mjs          # → p0.json（P0 40 条 + 发布者 25 人）
+node build-console.mjs
+</code></pre>
+<p>字段路径与本页表格一一对应，任一数字对不上，以 <code>metrics.json</code> 为准并在周报里更正。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

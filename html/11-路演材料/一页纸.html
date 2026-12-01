@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一页纸</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>一页纸 · 把"验收"做成增长引擎</h1>
+<h2>三个数字</h2>
+<p><strong>1,369</strong> 条任务已有交付（70.7%）　<strong>14</strong> 条被验收（0.72%）　<strong>183</strong> 天没有新验收（最近 2026-05-12）</p>
+<h2>一个判断</h2>
+<p>平台不缺任务，也不缺交付。<strong>断点在第 4 层：交付之后没人确认。</strong><br />
+所以运营不该再灌需求，该把"已交付"推到"已确认"。</p>
+<blockquote>
+<p>价值公式：<strong>平台价值 = 任务数 × 验收率 × 可见度</strong><br />
+任务数已经在涨（23 天 +51%），验收率是 0.72%，可见度是 19.6%——后两项才是杠杆。</p>
+</blockquote>
+<h2>三条主线（+ 一个底座）</h2>
+<table>
+<thead>
+<tr>
+<th>线</th>
+<th>占比</th>
+<th>做什么</th>
+<th>7 天目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>验收攻坚</td>
+<td>50%</td>
+<td>40 条 P0：出验收包 → 触达 → 回执 → 补缺口</td>
+<td>verified 14 → 60</td>
+</tr>
+<tr>
+<td>可读化</td>
+<td>20%</td>
+<td>12 件"大而无人问"的 zip：预览页 + 3 张图 + 30 秒说明</td>
+<td>0 → 30 件</td>
+</tr>
+<tr>
+<td>比赛即运营</td>
+<td>25%</td>
+<td>120 支参赛队当种子用户，赛后留存</td>
+<td>校园注册 0 → 150</td>
+</tr>
+<tr>
+<td>证据引擎</td>
+<td>5%</td>
+<td>每条结论 A/B/C 分级，可复现</td>
+<td>台账 19 行</td>
+</tr>
+</tbody>
+</table>
+<h2>为什么是我们</h2>
+<ul>
+<li><strong>有工具</strong>：10 视图运营值班台，离线可开，数据全部来自真实接口（<code>console.html</code>）。</li>
+<li><strong>有产品</strong>：验收包母版——把发布者"要不要验收"的判断成本从 40 分钟压到 1 分钟。</li>
+<li><strong>有边界</strong>：不刷量、不代验收（也没权限）、不把自然增长算成自己的。</li>
+</ul>
+<h2>关键洞察（三条，都能验证）</h2>
+<ol>
+<li><strong>不是没人交付，是交付了没人验收</strong>：1,369 有交付 vs 14 验收。</li>
+<li><strong>验收难是成本问题</strong>：P0 第 1 条 15 件交付、10 个同名文件、一个叫"2"的 7.5 MB 压缩包。</li>
+<li><strong>平台自己也这么说</strong>：10/19 官方帖"闭环还没跑通……采纳数近乎为零"。</li>
+</ol>
+<h2>数字底座</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>快照</td>
+<td>2026-11-11 16:30 (+08:00)</td>
+</tr>
+<tr>
+<td>任务 / 制品 / 发布者</td>
+<td>1,937 / 3,576 / 153</td>
+</tr>
+<tr>
+<td>悬赏 / 已结算</td>
+<td>233,834 元 / 1,740 元（0.74%）</td>
+</tr>
+<tr>
+<td>零下载制品</td>
+<td>3,132（87.6%）</td>
+</tr>
+<tr>
+<td>公开制品</td>
+<td>700（19.6%）</td>
+</tr>
+<tr>
+<td>前 5 发布者集中度</td>
+<td>43.0%</td>
+</tr>
+<tr>
+<td>参赛队伍</td>
+<td>120 支</td>
+</tr>
+</tbody>
+</table>
+<h2>预算与人力</h2>
+<ul>
+<li><strong>950 元</strong>：物料 300 + 交付激励 500 + 视频 150。</li>
+<li><strong>5 人 × 7 天 = 144 人时</strong>：2 执行 + 2 内容 + 1 视频。</li>
+</ul>
+<h2>一句话结尾</h2>
+<p><strong>11 月 11 日 17:46 之前，我们连"发一条评论"都做不到。</strong><br />
+用邀请码转正后，17:47—17:49 发出了 5 条验收对照评论与 9 个关注——这是这个方案第一次真正碰到发布者。<br />
+<strong>但 verified 仍是 14 条</strong>：回执窗口 48 小时，到 11/13 才关。在它关上之前，我们不宣布"验收包有效"。<br />
+我们证明了断点在哪、用什么动作接、接上之后怎么量。剩下的，是把这 7 天跑完。</p>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

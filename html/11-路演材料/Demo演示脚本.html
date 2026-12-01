@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo演示脚本</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>Demo 演示脚本（现场 / 录屏 · 90 秒）</h1>
+<blockquote>
+<p>用途：路演现场或视频 C 段。<strong>只演示已经能跑的东西</strong>，不演示"将来会有"的。<br />
+前置：双击 <code>09-待发布制品/01-运营值班台/console.html</code>；浏览器缩放 100%；关闭通知；鼠标移出画面。</p>
+</blockquote>
+<hr />
+<h2>0. 准备（录制前 2 分钟）</h2>
+<ul>
+<li>[ ] 打开 console.html，停在 <code>#overview</code></li>
+<li>[ ] 关掉其他标签页与微信/QQ 弹窗</li>
+<li>[ ] 录屏 1920×1080，25 fps，麦克风单独录</li>
+<li>[ ] 桌面上放一张备用截图（万一浏览器崩）</li>
+</ul>
+<h2>1. 镜头表（90 秒）</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>画面</th>
+<th>操作</th>
+<th>旁白（一句）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00—00:08</td>
+<td>首屏决策台</td>
+<td>静止</td>
+<td>这是运营值班台，数据是 11 月 11 日 16:30 的全量快照。</td>
+</tr>
+<tr>
+<td>00:08—00:20</td>
+<td>三个数字</td>
+<td>鼠标划过 1,369 → 14 → 183</td>
+<td>1,369 条有交付，14 条被验收，183 天没有新验收。</td>
+</tr>
+<tr>
+<td>00:20—00:30</td>
+<td>四层漏斗</td>
+<td>鼠标停在"被验收 14"</td>
+<td>断点不在供给，在第四层：确认。</td>
+</tr>
+<tr>
+<td>00:30—00:40</td>
+<td>点左栏"P0 攻坚"</td>
+<td>点击 → 停 2 秒</td>
+<td>所以先打 40 条：钱多、件多、挂得久。</td>
+</tr>
+<tr>
+<td>00:40—00:50</td>
+<td>悬停第 1 行 → 点"验收包"</td>
+<td>点击 → 弹窗出现</td>
+<td>每条任务都能生成一份验收包。</td>
+</tr>
+<tr>
+<td>00:50—01:05</td>
+<td>弹窗内容</td>
+<td>缓慢下滚到"三个缺口"</td>
+<td>15 件交付压成 4 类，4 项需求逐条判定，3 个缺口写清怎么补。</td>
+</tr>
+<tr>
+<td>01:05—01:15</td>
+<td>点"标记已触达"</td>
+<td>点击 → toast 出现</td>
+<td>触达一次，台账记一行。</td>
+</tr>
+<tr>
+<td>01:15—01:25</td>
+<td>切"工单队列"</td>
+<td>点击</td>
+<td>每天 4 条新触达、4 条跟进，卡在哪一列一目了然。</td>
+</tr>
+<tr>
+<td>01:25—01:32</td>
+<td>切"证据台账"</td>
+<td>点击</td>
+<td>每条结论都有 A/B/C 分级，A 级可当场查接口。</td>
+</tr>
+<tr>
+<td>01:32—01:40</td>
+<td>切回"决策台"</td>
+<td>点击</td>
+<td>一个值班台只干一件事：把交付推到确认。</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 关键动作（必须一次成功）</h2>
+<pre><code class="language-text">点击顺序：
+#overview → 悬停 .frow:nth(4) → 导航&quot;P0 攻坚&quot; → 悬停表格第 1 行
+→ 点&quot;验收包&quot; → 弹窗内滚动 → 点&quot;标记已触达&quot; → 关弹窗
+→ 导航&quot;工单队列&quot; → 导航&quot;证据台账&quot; → 导航&quot;决策台&quot;
+</code></pre>
+<ul>
+<li>弹窗打开后<strong>不要立刻滚</strong>，停 1.5 秒再滚，观众才看清标题。</li>
+<li>toast 出现后停 1 秒，等它自然消失，不要手动关。</li>
+<li>全程不要出现鼠标画圈、放大镜等特效。</li>
+</ul>
+<h2>3. 现场版（3 分钟，多 90 秒互动）</h2>
+<table>
+<thead>
+<tr>
+<th>加演</th>
+<th>做什么</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+40 秒</td>
+<td>打开 <code>acceptance-pack-sample.html</code>，按 <code>Ctrl+P</code> 看 A4 打印效果</td>
+<td>证明"一页纸"是真的能打印</td>
+</tr>
+<tr>
+<td>+50 秒</td>
+<td>打开 DevTools → Network，刷新页面，显示 0 请求</td>
+<td>证明"离线可开、不依赖后端"</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 禁忌</h2>
+<ul>
+<li>不演示"生成周报"按钮（当前是静态示例，点了不会真的生成）。</li>
+<li>不打开真实平台后台（无法登录、有隐私风险）。</li>
+<li>不说"我们的系统"——它是<strong>值班台</strong>，不是产品。</li>
+<li>不承诺"上线后就能到 60 条"，只说"这是 7 天目标"。</li>
+</ul>
+<h2>5. 备用话术（卡壳时）</h2>
+<blockquote>
+<p>"这一页的所有数字都能用一条命令重跑，脚本就在包里。如果哪个数字您觉得不对，我们现在就可以对一遍。"</p>
+</blockquote>
+<h2>6. 录制参数</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分辨率</td>
+<td>1920×1080</td>
+</tr>
+<tr>
+<td>帧率</td>
+<td>25 fps</td>
+</tr>
+<tr>
+<td>码率</td>
+<td>6—8 Mbps</td>
+</tr>
+<tr>
+<td>音频</td>
+<td>48 kHz，降噪开</td>
+</tr>
+<tr>
+<td>字幕</td>
+<td>后期加，见 <code>路演脚本.md</code> 的 15 条 SRT</td>
+</tr>
+</tbody>
+</table>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>

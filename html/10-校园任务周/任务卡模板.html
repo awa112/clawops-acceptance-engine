@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>任务卡模板</title><style>
+:root{--paper:#f3efe5;--card:#fbf8ef;--ink:#17221d;--muted:#6b7a72;--green:#114f3f;--lime:#dce985;--line:#d9d3c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC",Georgia,"Songti SC",serif;line-height:1.85}
+.wrap{max-width:860px;margin:0 auto;padding:40px 28px 80px}
+.crumb{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--lime)}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}
+h1{font-size:29px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 22px}
+h2{font-size:20px;margin:34px 0 10px;padding-left:9px;border-left:4px solid var(--green)}
+h3{font-size:16px;margin:24px 0 8px;color:var(--green)}
+p,li{font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card);font-size:13.5px;
+ font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:#e9e4d4;text-align:left;font-weight:700}
+tr:nth-child(even) td{background:#f8f4e8}
+code{background:#e9e4d4;padding:1px 5px;border-radius:3px;font-size:13px}
+pre{background:#17221d;color:#e8e4d5;padding:14px 16px;overflow:auto;border-left:4px solid var(--lime)}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--card);border-left:4px solid var(--lime);color:#33413a}
+hr{border:none;border-top:1px dashed var(--line);margin:30px 0}
+img{max-width:100%;border:1px solid var(--line)}
+a{color:var(--green)}
+.nav{display:flex;gap:14px;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12.5px;margin-top:40px;padding-top:14px;border-top:1px dashed var(--line)}
+.nav a{color:var(--muted);text-decoration:none} .nav a:hover{color:var(--green)}
+</style></head><body><div class="wrap">
+<div class="crumb"><a href="index.html">← 返回目录</a></div>
+<h1>10-3 · 任务卡模板</h1>
+<blockquote>
+<p>一张卡 = 一条可直接发布的平台任务。复制本模板填写，六张种子卡见 <code>08-种子任务卡片.md</code>。<br />
+规则：需求方必须真实署名；悬赏由需求方确认；验收标准必须可勾选。</p>
+</blockquote>
+<hr />
+<h2>模板</h2>
+<pre><code>标题：{一句话说清交付物，不超过 30 字}
+领域：{港航 / 多式联运 / 物流枢纽 / 公路 / 航空 / 铁路 / 口岸 / 特种运输 / 数据分析 / 其他}
+类型：{数据 / 数据分析 / 知识 / 场景 Demo}
+难度：{低 / 中 / 高}    预计工时：{N 小时}
+悬赏：{N} 元           期望交付日：{YYYY-MM-DD}
+
+一、背景（≤80 字）
+{谁在什么场景下需要这份东西，用来做什么决定}
+
+二、交付要求（3—5 条，必须可核）
+1. {文件名与格式}
+2. {覆盖范围 / 条数 / 字段数}
+3. {必须附来源或脚本}
+4. {可选：图表 / 视频 / README}
+
+三、验收标准（逐条可打勾）
+□ {可数：≥N 条 / ≥N 个字段}
+□ {可查：每条有公开来源链接}
+□ {可跑：双击能开 / 换数据只改一个文件}
+□ {可读：300 字以内说明，说清结论与局限}
+
+四、不接受的交付
+- 只有截图没有源文件
+- 数据无来源、无采集日期
+- 同一份内容拆成多个文件充数
+- 含未公开的企业名、个人信息
+
+五、需求方
+{单位 / 姓名}（同意公开联系方式：是 / 否，否者由平台代收）
+
+六、验收承诺
+交付后 7 天内给结论；需要修改的，一次说清缺口与期限。
+</code></pre>
+<hr />
+<h2>填写示例（卡 1）</h2>
+<pre><code>标题：港口集装箱进出口单证字段对照表（10 个常见单证）
+领域：港航    类型：数据    难度：低    预计工时：4 小时
+悬赏：80 元    期望交付日：2026-11-25
+
+一、背景
+单证岗新人常在字段中英文与必填项上出错，需要一张能贴在工位上的对照表。
+
+二、交付要求
+1. fields.csv：10 个单证 × 全部字段（中英文、必填、取值示例）
+2. sources.md：每个单证的官方或权威来源链接
+3. note.md：300 字，指出最易填错的 3 个字段及原因
+
+三、验收标准
+□ 字段总数 ≥60
+□ 每个单证至少 1 个来源链接
+□ note.md 明确写出 3 个易错点
+□ 文件为 UTF-8，CSV 可直接用 Excel 打开
+
+四、不接受的交付
+- 只有截图；- 来源写&quot;百度百科&quot;；- 10 个单证其实是同一份模板改名
+</code></pre>
+<hr />
+<h2>发布前检查</h2>
+<ul>
+<li>[ ] 标题里没有"高质量""专业"这类无法判断的词</li>
+<li>[ ] 验收标准每一条都能用"是/否"回答</li>
+<li>[ ] 悬赏与工时匹配（低于 20 元/小时的任务不建议发）</li>
+<li>[ ] 需求方已同意署名与验收承诺</li>
+<li>[ ] 已在平台创建，拿到 <code>task_id</code>，回填到任务周台账</li>
+</ul>
+<div class="nav"><a href="index.html">目录</a></div>
+</div></body></html>
