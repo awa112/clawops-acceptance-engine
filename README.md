@@ -253,6 +253,3 @@ DataClawHub 的名称、平台界面、任务与制品数据来源于平台及�
 <p align="center">
   <sub>ClawOps / 2026 · 先让交付被看见，再谈增长。</sub>
 </p>
-#   c l a w o p s - a c c e p t a n c e - e n g i n e  
- #   c l a w o p s - a c c e p t a n c e - e n g i n e  
- 
